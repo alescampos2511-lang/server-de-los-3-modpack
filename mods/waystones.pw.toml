@@ -1,0 +1,13 @@
+name = "Waystones"
+filename = "waystones-neoforge-26.3-26.3.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LOpKHB2A/versions/D1XOenHL/waystones-neoforge-26.3-26.3.0.4.jar"
+hash-format = "sha512"
+hash = "2e6977b389ec4bb0472e125dc326410a68634233f4e3c9e1d821622dfae525c5987ce00b8bfd1d63aa89206a0320ba1727729c38525c7405e3f31d5e379e6f1a"
+
+[update]
+[update.modrinth]
+mod-id = "LOpKHB2A"
+version = "D1XOenHL"

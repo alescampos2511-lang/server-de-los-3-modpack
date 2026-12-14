@@ -1,0 +1,13 @@
+name = "Sodium Extra"
+filename = "sodium-extra-neoforge-0.9.7+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/PtjYWJkn/versions/4fPK7F14/sodium-extra-neoforge-0.9.7%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "5c3c821d49e13a47ca2c80a06b0db154c53fca9367c03306b65a9c4e9c1c276c0e0a90cdad39805aba5c035b33bfdb28625584561ade2971cdb39feb560ce68b"
+
+[update]
+[update.modrinth]
+mod-id = "PtjYWJkn"
+version = "4fPK7F14"

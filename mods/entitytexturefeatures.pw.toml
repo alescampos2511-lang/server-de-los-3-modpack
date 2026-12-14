@@ -1,0 +1,13 @@
+name = "[ETF] Entity Texture Features"
+filename = "entity_texture_features-7.2.9-26.3-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVzZfTc1/versions/NOjH4DGY/entity_texture_features-7.2.9-26.3-neoforge.jar"
+hash-format = "sha512"
+hash = "4fae9a491b581e911ee95ef8168209f811f0bdd853cbb7bfca5bfbc113d5edd8b6be80ce968a73f3b7b5ef7beea70ab94a2d83bda2565cd6a9aaf1211cc39e60"
+
+[update]
+[update.modrinth]
+mod-id = "BVzZfTc1"
+version = "NOjH4DGY"

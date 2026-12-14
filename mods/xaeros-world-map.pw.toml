@@ -1,0 +1,13 @@
+name = "Xaero's World Map"
+filename = "xaeroworldmap-neoforge-26.3-1.47.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NcUtCpym/versions/vvz6ueWO/xaeroworldmap-neoforge-26.3-1.47.3.jar"
+hash-format = "sha512"
+hash = "8fe0f52ed5dab3070fd228e9c0da7e9f3584433b575d4299368128b99e2cddcc0108fa877a36b279696b0bd4aa125b5bbea4d00e0696337eeaad13c724102591"
+
+[update]
+[update.modrinth]
+mod-id = "NcUtCpym"
+version = "vvz6ueWO"

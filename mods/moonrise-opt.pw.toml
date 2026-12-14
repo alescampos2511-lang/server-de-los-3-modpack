@@ -1,0 +1,13 @@
+name = "Moonrise"
+filename = "Moonrise-NeoForge-1.2.3+67ddf0d.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/KOHu7RCS/versions/og5kZm31/Moonrise-NeoForge-1.2.3%2B67ddf0d.jar"
+hash-format = "sha512"
+hash = "dffdb81c81bb5613c374d6188245c56c24814a0ed62411dc65eb8f6e63c3e55c62e916d5a512e9a5109bf09e578bfeccf245f1e9cff6077f6745563a7dec4540"
+
+[update]
+[update.modrinth]
+mod-id = "KOHu7RCS"
+version = "og5kZm31"

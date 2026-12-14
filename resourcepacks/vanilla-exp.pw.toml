@@ -1,0 +1,13 @@
+name = "Vanilla Experience+"
+filename = "§6§lVanilla Experience+§0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8bf2GogI/versions/mkAZb0Yd/%C2%A76%C2%A7lVanilla%20Experience%2B%C2%A70.zip"
+hash-format = "sha512"
+hash = "5f3ccfa95be1539098605ac32d07e00ca507dbbddfa40dbf552347c6fec79ea52737b3b861355fbf4506fff220f5108aee9f7ead36d3886719e61cdc95af0823"
+
+[update]
+[update.modrinth]
+mod-id = "8bf2GogI"
+version = "mkAZb0Yd"

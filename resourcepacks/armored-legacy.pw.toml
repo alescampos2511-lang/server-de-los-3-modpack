@@ -1,0 +1,13 @@
+name = "Armored Legacy"
+filename = "Armored Legacy 1.6.0+26.3.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zwmalH7z/versions/bwCz6yGQ/Armored%20Legacy%201.6.0%2B26.3.zip"
+hash-format = "sha512"
+hash = "526dc7b30f51747f1d29877313981f0a03268903e934fcec6b1caac602b8b7c413aacde1d875913f73e124650a1a6c29f3840bae113fd6abc5637e07328c8fdd"
+
+[update]
+[update.modrinth]
+mod-id = "zwmalH7z"
+version = "bwCz6yGQ"

@@ -1,0 +1,13 @@
+name = "Server de los 3"
+author = "BurritoMojoJojo"
+version = "1.9.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "ced3026928676a44c18f73290d222f2d9ce4cb685058f42f1132cfc6f8a384d5"
+
+[versions]
+minecraft = "26.3"
+neoforge = "26.3.0.119"

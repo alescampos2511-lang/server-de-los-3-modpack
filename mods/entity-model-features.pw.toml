@@ -1,0 +1,13 @@
+name = "[EMF] Entity Model Features"
+filename = "entity_model_features-3.3.16-26.3-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/4I1XuqiY/versions/tiQLeGtB/entity_model_features-3.3.16-26.3-neoforge.jar"
+hash-format = "sha512"
+hash = "b7713c9f6916759481126897117bc9bbf557eeb9baa22698e46abbd0a4d9ad9fd937183be4fd54641db7113d66a0632b600756d83d39e03c44878f6f63d38a1b"
+
+[update]
+[update.modrinth]
+mod-id = "4I1XuqiY"
+version = "tiQLeGtB"
