@@ -76,6 +76,11 @@ hash = "bdb355067c96a55915cf0925fd4220b2cbfd7d199b6275f0adf48cce48bf5483"
 metafile = true
 
 [[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "57366253aea0de28ae40a99051508dcf45f23bd78b54bf0e140330767bd5d376"
+metafile = true
+
+[[files]]
 file = "mods/iris.pw.toml"
 hash = "0713ea72696695527d7eafe2d9cbc35185c1d026a84750270dc25c4f82b9cea6"
 metafile = true
@@ -148,6 +153,16 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "358bb105d82a22d9dae3243ae437aa6b1d5344461a22227d01e12a0f89bda9c1"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "e7f1146019dc73e642c3da14663d1567944d74cc62d25f5bee293a873c2a8fab"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-storage.pw.toml"
+hash = "65f7c3f2d22dae0b183c13bbf9288ebe52174724e56d236ca6f2fd1349432782"
 metafile = true
 
 [[files]]

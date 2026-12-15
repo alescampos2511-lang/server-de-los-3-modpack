@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.10.0"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.11.0"
 MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -14,7 +14,7 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
         "appleskin", "waystones", "simple-voice-chat",
         "moonrise-opt", "clumps", "ai-improvements", "packet-fixer", "dynamic-fps", "moreculling", "badoptimizations",
         "sodium-extra", "reeses-sodium-options", "iris", "sodium-shadowy-path-blocks", "lambdynamiclights",
-        "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "gravestone-mod"]
+        "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "gravestone-mod", "sophisticated-storage", "inventory-essentials"]
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # Sin Weskerson's 3D Items (tools-and-utils): sus shaders rompen la carga de paquetes en NeoForge 26.3.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
