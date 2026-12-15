@@ -66,6 +66,11 @@ hash = "92c5e3dc9b31dd53c79385d4551a46e723dfda0c0909c46954e4b3b220c20a1a"
 metafile = true
 
 [[files]]
+file = "mods/gravestone-mod.pw.toml"
+hash = "b105da3f52d40a53b9cdb6e3ff973fa5ceac6c653544f10aacbfd446f55f576a"
+metafile = true
+
+[[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "bdb355067c96a55915cf0925fd4220b2cbfd7d199b6275f0adf48cce48bf5483"
 metafile = true
