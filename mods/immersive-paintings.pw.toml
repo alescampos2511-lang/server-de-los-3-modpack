@@ -1,0 +1,13 @@
+name = "Immersive Paintings"
+filename = "immersive_paintings-neoforge-26.3-0.8.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6txNkua3/versions/OPFnRzhS/immersive_paintings-neoforge-26.3-0.8.2.jar"
+hash-format = "sha512"
+hash = "f9dea7327d091386363faf256076a4bf785ac61969a25c15614589694402f3aa06800f5d2ccc940e7a08be0b39d7d55e6153321f092c4384641288335942db1e"
+
+[update]
+[update.modrinth]
+mod-id = "6txNkua3"
+version = "OPFnRzhS"

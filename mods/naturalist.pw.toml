@@ -1,0 +1,13 @@
+name = "Naturalist"
+filename = "naturalist-2.0.7-neoforge-26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/F8BQNPWX/versions/UXzcxSCp/naturalist-2.0.7-neoforge-26.3.jar"
+hash-format = "sha512"
+hash = "b1a220dc6bcb6101911226a57d75d62f2797461c3e529e8cf7110673b69632538c4a129b135f9572411cbc60336c096e056488fbe1528638196c247eef6492cd"
+
+[update]
+[update.modrinth]
+mod-id = "F8BQNPWX"
+version = "UXzcxSCp"

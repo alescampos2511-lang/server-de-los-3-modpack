@@ -6,6 +6,11 @@ hash = "4d82a3d74fa50021233030eb4eb1cfcba525f6c4f549f27bd330cded3d253aad"
 metafile = true
 
 [[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "0ba0efb30e5a115d9e88c165648fef2ebee7f22f2d266612d239b14e91944eff"
+metafile = true
+
+[[files]]
 file = "mods/appleskin.pw.toml"
 hash = "63cc6376e906a2a5dbf0b533736706e2d73e4caff41c26968f0f41ec39f584cc"
 metafile = true
@@ -41,6 +46,16 @@ hash = "229c7bf0562cf566af43dc483e25f04f1fec4367b9bf1f3e6e3c47bad0f9185a"
 metafile = true
 
 [[files]]
+file = "mods/controlling.pw.toml"
+hash = "ddd4ca16e3d42bdeab420c8b4c8c6447cd9d670c9048c4a6a46ae091f95beb44"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "9dd657b0e4ada43c08f2172fc50bae90e4ed7438b1549666c122901a8d9f6033"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "319f2a4be8af9f7500457fbe40c800d88393203d2ccc2af48f7f32fa40a4fb95"
 metafile = true
@@ -71,6 +86,11 @@ hash = "92c5e3dc9b31dd53c79385d4551a46e723dfda0c0909c46954e4b3b220c20a1a"
 metafile = true
 
 [[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "9bc7d3200a1a32c256ab2f23121e9f489d16625e8dfb5c98b75cfb4b279c6f91"
+metafile = true
+
+[[files]]
 file = "mods/gravestone-mod.pw.toml"
 hash = "b105da3f52d40a53b9cdb6e3ff973fa5ceac6c653544f10aacbfd446f55f576a"
 metafile = true
@@ -78,6 +98,11 @@ metafile = true
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
 hash = "bdb355067c96a55915cf0925fd4220b2cbfd7d199b6275f0adf48cce48bf5483"
+metafile = true
+
+[[files]]
+file = "mods/immersive-paintings.pw.toml"
+hash = "f1bd79e524bbbe6d84f88fa4184041951bf3dc7c6596b1991949e0042d384cf6"
 metafile = true
 
 [[files]]
@@ -96,8 +121,18 @@ hash = "ddc78c43c2138b55622ebc5f18299dd7248c8bf00681f605de7de8f4c75f4b31"
 metafile = true
 
 [[files]]
+file = "mods/jamlib.pw.toml"
+hash = "4a460a64639af7f01fec2358425e6cc80be806a6113a71203ecf081c2d19d13d"
+metafile = true
+
+[[files]]
 file = "mods/jei.pw.toml"
 hash = "17fbbf03c4dbd397307ed8ec52da3db3347edc298b2cca0ab52ac3d56f7423c8"
+metafile = true
+
+[[files]]
+file = "mods/kotlin-lang-forge.pw.toml"
+hash = "afda019678692a3bc8b03dcbb8b7a0148b4707a07f7774406c4ba627cd9dbbe2"
 metafile = true
 
 [[files]]
@@ -176,6 +211,16 @@ hash = "5d0b62a9899c70220ae860f9a676b95d18cc3f9c0c379609b89dbbc997dbf237"
 metafile = true
 
 [[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "947c0322f9c5c6362c6010b1ba539681b2dd806bef2505e9fcd7bf45b7b8734a"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "e601fe5b6243bf7b857aaf4bd8be7b41968d903dd8d880221869738ccccc8d86"
+metafile = true
+
+[[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "e790257d8302072cb5e2bccb9d4e5d6f7dead33b071dedc5435581ea6c7a1dd7"
 metafile = true
@@ -188,6 +233,16 @@ metafile = true
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
 hash = "5a5b805744ec6b639207c683b62f7d13105e078fba52a73a9d27b12942fef448"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "4af38d691bfd400518113d5e2d751d6394564e50087354df7a5416e98203ef9a"
+metafile = true
+
+[[files]]
+file = "mods/searchables.pw.toml"
+hash = "502d103fa2f5b698e632cd879d7e2948b4f07360f06233e1908ecb24c74150ff"
 metafile = true
 
 [[files]]
@@ -258,6 +313,16 @@ metafile = true
 [[files]]
 file = "mods/xaeros-world-map.pw.toml"
 hash = "5acd23cd0e9ac7c3d4fac7d1759af99be5e04f2e33abf9fc4da8059707d559ee"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "c3824ad0cd763e50279d5245d6f7db7d72495d2034d869af5a9d9fa86fe7085a"
+metafile = true
+
+[[files]]
+file = "mods/zoomify.pw.toml"
+hash = "ae86fdc9623a69c6ce19c2a56e03e86277cb2b28ef766dfa47b992b861322d02"
 metafile = true
 
 [[files]]
