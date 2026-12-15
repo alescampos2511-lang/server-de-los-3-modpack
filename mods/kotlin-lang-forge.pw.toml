@@ -1,6 +1,6 @@
 name = "KotlinLangForge"
 filename = "KotlinLangForge-2.20.2-k2.5.0-3.1+neoforge.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/1vrSzlao/versions/1rpE7ByS/KotlinLangForge-2.20.2-k2.5.0-3.1%2Bneoforge.jar"
