@@ -301,11 +301,6 @@ hash = "2bae9ae2675cff39d892ea1def6066ebc3cb6026391323c86bf2ca912b1f03a1"
 metafile = true
 
 [[files]]
-file = "mods/structure-layout-optimizer.pw.toml"
-hash = "54a8ef41a61e29c4dd6d2b57ddc70f797c478d1f44960dd4618e53198839cc96"
-metafile = true
-
-[[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "f7c26632ab4818d6e991969514af6fff395913e84095e63c896d649fc36cd468"
 metafile = true
