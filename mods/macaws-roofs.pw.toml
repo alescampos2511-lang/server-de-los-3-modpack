@@ -1,0 +1,13 @@
+name = "Macaw's Roofs"
+filename = "mcw-roofs-2.3.3-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/B8jaH3P1/versions/BvcpY8hI/mcw-roofs-2.3.3-mc26.3neoforge.jar"
+hash-format = "sha512"
+hash = "e607af4a23d235708c217f2f6e9d619c78e5900e83f1bfc975eba2120b5c90e3442ded5d4edaf041facb0a8406259e51a47f18224fd0fa915b9ca18f62ee71c0"
+
+[update]
+[update.modrinth]
+mod-id = "B8jaH3P1"
+version = "BvcpY8hI"

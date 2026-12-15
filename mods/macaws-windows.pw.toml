@@ -1,0 +1,13 @@
+name = "Macaw's Windows"
+filename = "mcw-windows-2.4.3-mc26.3neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/C7I0BCni/versions/bR0T8isX/mcw-windows-2.4.3-mc26.3neoforge.jar"
+hash-format = "sha512"
+hash = "4d30d8f5cebdc400f7001f9bc8ea3de543044075cdae2c61084710799da90d90c317ade1a86d693c153ac50a35de281450367006964740c505f779dae3fa5a37"
+
+[update]
+[update.modrinth]
+mod-id = "C7I0BCni"
+version = "bR0T8isX"

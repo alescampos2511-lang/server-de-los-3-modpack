@@ -36,6 +36,11 @@ hash = "f8e2132c46d1f1253285ba4ebf293db712b76cb7f882ce33d7ef73fa11f48c80"
 metafile = true
 
 [[files]]
+file = "mods/connected-glass.pw.toml"
+hash = "229c7bf0562cf566af43dc483e25f04f1fec4367b9bf1f3e6e3c47bad0f9185a"
+metafile = true
+
+[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "319f2a4be8af9f7500457fbe40c800d88393203d2ccc2af48f7f32fa40a4fb95"
 metafile = true
@@ -106,6 +111,56 @@ hash = "58494f8b8b4fc17e2a72c9e2bea9acbf67c3e85ab3e4084e6b3e268fe745b928"
 metafile = true
 
 [[files]]
+file = "mods/macaws-bridges.pw.toml"
+hash = "3c2bb6ab41d117f4dd02f3d8721fc3a8a2ae636f05d72d066f76ed24030da538"
+metafile = true
+
+[[files]]
+file = "mods/macaws-doors.pw.toml"
+hash = "21fd61d08374a338dd646d3b597ca5521783ed32db846ef9bf592c6e53262e3f"
+metafile = true
+
+[[files]]
+file = "mods/macaws-fences-and-walls.pw.toml"
+hash = "f7af403d7913201f3a80da8d9aa4b5ce1f8c32c92a0b20b055da845ee99a6fc8"
+metafile = true
+
+[[files]]
+file = "mods/macaws-furniture.pw.toml"
+hash = "5adbaf901408a4a4728d06dcee61506e1d9378dd35bfb0f2ddd1ec9fab12b2fb"
+metafile = true
+
+[[files]]
+file = "mods/macaws-lights-and-lamps.pw.toml"
+hash = "48e8e86e52306f57339851b3fd723bb1aae730f7d50bf3beaf8a69d59d2e5436"
+metafile = true
+
+[[files]]
+file = "mods/macaws-paths-and-pavings.pw.toml"
+hash = "0acfc4b62252fcde3ccc73e70fd2ac71beafe8c55b3061533d80584b6865bf90"
+metafile = true
+
+[[files]]
+file = "mods/macaws-roofs.pw.toml"
+hash = "6ef7581b254dd4fcf2beb1fb6c5d7cbce33444efcc089c40f9a3d153a7a5817d"
+metafile = true
+
+[[files]]
+file = "mods/macaws-stairs.pw.toml"
+hash = "02546bca5cb165f8da9f6892aa6dc1ef9fbe8164cf89e08d63f6f89394d8c920"
+metafile = true
+
+[[files]]
+file = "mods/macaws-trapdoors.pw.toml"
+hash = "9b967f2336d4bbbe0f97380c64d5407b8e96549536f7284d025a0de89ecb361a"
+metafile = true
+
+[[files]]
+file = "mods/macaws-windows.pw.toml"
+hash = "75fc8db73ce10d758576096602ccef1b53d50d4bb4de21dd9076581f6ea57469"
+metafile = true
+
+[[files]]
 file = "mods/mezzconfig.pw.toml"
 hash = "878e74091848a40f0ff18a1a8ef1ea1d16fb7ebc288253fbf71573da2b4f1962"
 metafile = true
@@ -123,6 +178,11 @@ metafile = true
 [[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "e790257d8302072cb5e2bccb9d4e5d6f7dead33b071dedc5435581ea6c7a1dd7"
+metafile = true
+
+[[files]]
+file = "mods/rechiseled.pw.toml"
+hash = "b0b2cd1fc38a7fcc792b6f2981e18e2802401706655475afa8305f6ffda0ba1c"
 metafile = true
 
 [[files]]
@@ -168,6 +228,16 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "2bae9ae2675cff39d892ea1def6066ebc3cb6026391323c86bf2ca912b1f03a1"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "f7c26632ab4818d6e991969514af6fff395913e84095e63c896d649fc36cd468"
+metafile = true
+
+[[files]]
+file = "mods/supermartijn642s-core-lib.pw.toml"
+hash = "ca42c6321408ccc758ab903f390560493dc763bd67bcade316a113d5b1460da7"
 metafile = true
 
 [[files]]
