@@ -1,0 +1,13 @@
+name = "3D Skin Layers"
+filename = "skinlayers3d-neoforge-1.12.0-mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/zV5r3pPn/versions/ftewSdet/skinlayers3d-neoforge-1.12.0-mc26.3.jar"
+hash-format = "sha512"
+hash = "9a592abcd06ba20cc08ce3c84c059efea302e7d7ef2ad8a8c28b2ea0ca233fde9f9944a0a2a426468461e2e6ab3aa577208ea5c4cdc331c7057636177fe00c3d"
+
+[update]
+[update.modrinth]
+mod-id = "zV5r3pPn"
+version = "ftewSdet"

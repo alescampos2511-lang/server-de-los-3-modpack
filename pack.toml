@@ -1,12 +1,12 @@
 name = "Server de los 3"
 author = "BurritoMojoJojo"
-version = "1.14.1"
+version = "1.15.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "9ebff9139f234b8f36c219a047d506d3b879be2306e3ebebcb1552c4ff2b1be6"
+hash = "86679de5f2d539c79c14c42b7c81bcef24f90c80e98263f21d7eac3715bd8baa"
 
 [versions]
 minecraft = "26.3"

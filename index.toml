@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/3dskinlayers.pw.toml"
+hash = "92920b03fc90267024b6ab0331d969be002b30b18dbf9b24333fe012a54fc408"
+metafile = true
+
+[[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "4d82a3d74fa50021233030eb4eb1cfcba525f6c4f549f27bd330cded3d253aad"
 metafile = true
@@ -58,6 +63,11 @@ metafile = true
 [[files]]
 file = "mods/creativecore.pw.toml"
 hash = "9dd657b0e4ada43c08f2172fc50bae90e4ed7438b1549666c122901a8d9f6033"
+metafile = true
+
+[[files]]
+file = "mods/custom-player-models.pw.toml"
+hash = "928f3d385ad80e491230fd64309501b7b381eff631569185d999d27f14242f85"
 metafile = true
 
 [[files]]
@@ -206,6 +216,11 @@ hash = "878e74091848a40f0ff18a1a8ef1ea1d16fb7ebc288253fbf71573da2b4f1962"
 metafile = true
 
 [[files]]
+file = "mods/minecraftcapes.pw.toml"
+hash = "941022766c3ce6e44fc574b2a66667bc206b31876e3bba7c44085755b9f0b9fa"
+metafile = true
+
+[[files]]
 file = "mods/modernfix-mvus.pw.toml"
 hash = "30c12f0a0c767816bb737ad122e31b2f2a25b76adb9acb0227c0a0d123cbdf11"
 metafile = true
@@ -313,6 +328,11 @@ metafile = true
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "6902f055cb7353c163777c838664bed50a4149145f24d8e1ab546cebee715f22"
+metafile = true
+
+[[files]]
+file = "mods/wavey-capes.pw.toml"
+hash = "45f37a42a1360825403d62f416095fbea8a76d35a4a285e9121cacc4344629ed"
 metafile = true
 
 [[files]]
