@@ -1,11 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "mods/3dskinlayers.pw.toml"
-hash = "92920b03fc90267024b6ab0331d969be002b30b18dbf9b24333fe012a54fc408"
-metafile = true
-
-[[files]]
 file = "mods/ai-improvements.pw.toml"
 hash = "4d82a3d74fa50021233030eb4eb1cfcba525f6c4f549f27bd330cded3d253aad"
 metafile = true
