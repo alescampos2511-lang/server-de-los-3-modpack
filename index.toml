@@ -172,7 +172,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "fe7d09a9dae96427c1869b2e32f762a6b3e83ecdea2c682f514d1efeb369dfe0"
+hash = "bb56f1453399f9bf959f487e4a71fba3bc4be901a60ac26ca75a6449ae419569"
 preserve = true
 
 [[files]]
@@ -223,11 +223,6 @@ metafile = true
 [[files]]
 file = "resourcepacks/remodeled-doors.pw.toml"
 hash = "37975d825104ff6a734ca25594ef6bd9d929a171136fdb8dbb2da542d8fcb7af"
-metafile = true
-
-[[files]]
-file = "resourcepacks/tools-and-utils.pw.toml"
-hash = "f93634931b2d93e210e1fe3708857d90f4538cde929abb44cb97c495c24881fa"
 metafile = true
 
 [[files]]

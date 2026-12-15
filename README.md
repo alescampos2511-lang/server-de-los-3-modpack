@@ -25,7 +25,7 @@ Listo. Cada vez que abras el juego se bajan solos los cambios del modpack.
 
 - Sin shaders; distancia de renderizado 8–10.
 - *Opciones → Video*: gráficos **Rápidos**, nubes apagadas, partículas mínimas.
-- En *Opciones → Paquetes de recursos* puedes quitar los más pesados: Armored Legacy, Weskerson's 3D Items y Better Leaves.
+- En *Opciones → Paquetes de recursos* puedes quitar los más pesados: Armored Legacy y Better Leaves.
 
 ## Para quien mantiene el pack
 

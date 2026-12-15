@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.9.0"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.9.1"
 MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -16,8 +16,9 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
         "sodium-extra", "reeses-sodium-options", "iris", "sodium-shadowy-path-blocks", "lambdynamiclights",
         "entity-model-features", "entitytexturefeatures", "fusion-connected-textures"]
 # Paquetes de recursos (solo cliente), activos de fábrica.
+# Sin Weskerson's 3D Items (tools-and-utils): sus shaders rompen la carga de paquetes en NeoForge 26.3.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
-RESOURCEPACKS = ["tools-and-utils", "armored-legacy", "visual-armor-trims", "better-lanterns",
+RESOURCEPACKS = ["armored-legacy", "visual-armor-trims", "better-lanterns",
                  "remodeled-doors", "rays-3d-ladders", "rays-3d-rails", "better-leaves", "fancy-crops",
                  "os-colorful-grasses", "fresh-flower-pots", "mt-ct-d", "vanilla-exp"]
 FABRIC_API = "P7dR8mSH"  # los jars multiloader la declaran, pero en NeoForge no hace falta
