@@ -6,6 +6,11 @@ hash = "4d82a3d74fa50021233030eb4eb1cfcba525f6c4f549f27bd330cded3d253aad"
 metafile = true
 
 [[files]]
+file = "mods/alternate-current.pw.toml"
+hash = "a375ecca97fd27a7a37eb4c17d2752df30564bbd491b69f14ceb8cdf3992a44c"
+metafile = true
+
+[[files]]
 file = "mods/ambientsounds.pw.toml"
 hash = "0ba0efb30e5a115d9e88c165648fef2ebee7f22f2d266612d239b14e91944eff"
 metafile = true
@@ -201,6 +206,11 @@ hash = "878e74091848a40f0ff18a1a8ef1ea1d16fb7ebc288253fbf71573da2b4f1962"
 metafile = true
 
 [[files]]
+file = "mods/modernfix-mvus.pw.toml"
+hash = "30c12f0a0c767816bb737ad122e31b2f2a25b76adb9acb0227c0a0d123cbdf11"
+metafile = true
+
+[[files]]
 file = "mods/moonrise-opt.pw.toml"
 hash = "ff5177e4876683e3fa84f9b39b86d9dbceb28afb84582cdff0132d16e4366e65"
 metafile = true
@@ -238,6 +248,11 @@ metafile = true
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
 hash = "4af38d691bfd400518113d5e2d751d6394564e50087354df7a5416e98203ef9a"
+metafile = true
+
+[[files]]
+file = "mods/rrls.pw.toml"
+hash = "6a6aeffd9c9320232556ae6b74393548820a03d00eaa2da9dd6a64e3ef74b66d"
 metafile = true
 
 [[files]]
@@ -283,6 +298,11 @@ metafile = true
 [[files]]
 file = "mods/spark.pw.toml"
 hash = "2bae9ae2675cff39d892ea1def6066ebc3cb6026391323c86bf2ca912b1f03a1"
+metafile = true
+
+[[files]]
+file = "mods/structure-layout-optimizer.pw.toml"
+hash = "54a8ef41a61e29c4dd6d2b57ddc70f797c478d1f44960dd4618e53198839cc96"
 metafile = true
 
 [[files]]

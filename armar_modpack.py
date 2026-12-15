@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.13.1"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.14.0"
 MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -16,7 +16,8 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
         "sodium-extra", "reeses-sodium-options", "iris", "sodium-shadowy-path-blocks", "lambdynamiclights",
         "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "gravestone-mod", "sophisticated-storage", "inventory-essentials",
         "macaws-doors", "macaws-windows", "macaws-bridges", "macaws-roofs", "macaws-furniture", "macaws-fences-and-walls", "macaws-paths-and-pavings", "macaws-trapdoors", "macaws-lights-and-lamps", "macaws-stairs", "rechiseled", "connected-glass",
-        "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify"]
+        "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
+        "modernfix-mvus", "rrls", "alternate-current", "structure-layout-optimizer"]
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # Sin Weskerson's 3D Items (tools-and-utils): sus shaders rompen la carga de paquetes en NeoForge 26.3.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
