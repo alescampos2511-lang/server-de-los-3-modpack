@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.15.1"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.16.0"
 MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -18,7 +18,8 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
         "macaws-doors", "macaws-windows", "macaws-bridges", "macaws-roofs", "macaws-furniture", "macaws-fences-and-walls", "macaws-paths-and-pavings", "macaws-trapdoors", "macaws-lights-and-lamps", "macaws-stairs", "rechiseled", "connected-glass",
         "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
         "modernfix-mvus", "rrls", "alternate-current",
-        "custom-player-models", "minecraftcapes", "wavey-capes"]
+        "custom-player-models", "minecraftcapes", "wavey-capes",
+        "buildprint"]
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # Sin Weskerson's 3D Items (tools-and-utils): sus shaders rompen la carga de paquetes en NeoForge 26.3.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
@@ -112,6 +113,11 @@ def write_packwiz(folder):
             f"[update]\n[update.modrinth]\nmod-id = \"{e['project_id']}\"\nversion = \"{e['version_id']}\"\n",
             metafile=True)
     put("options.txt", options_txt(), preserve=True)  # solo la primera vez; no pisa los ajustes de cada quien
+    # Planos para BuildPrint: se generan aparte (ver castillo/README.md) y aquí solo se indexan.
+    sdir = os.path.join(folder, "schematics")
+    for name in sorted(os.listdir(sdir)) if os.path.isdir(sdir) else []:
+        with open(os.path.join(sdir, name), "rb") as fh:
+            written[f"schematics/{name}"] = (hashlib.sha256(fh.read()).hexdigest(), {})
 
     index = "hash-format = \"sha256\"\n"
     for rel in sorted(written):

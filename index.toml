@@ -31,6 +31,11 @@ hash = "1e0bce033522f19d999f0ae750d1c4448c5d71d6cae6cfadf2bd752364f241b8"
 metafile = true
 
 [[files]]
+file = "mods/buildprint.pw.toml"
+hash = "ce971eab6b12bf14a4d1d342c18985b07d8440bb8551c99bf1ca64a21e6187a6"
+metafile = true
+
+[[files]]
 file = "mods/chunky.pw.toml"
 hash = "53e3bf53bbcaa93030dbe0786387fb28b1170c575a01fe3edb26fade4c216058"
 metafile = true
@@ -419,3 +424,7 @@ metafile = true
 file = "resourcepacks/visual-armor-trims.pw.toml"
 hash = "06aba9b448d75d75754fe0ffd4a2ec83f1f7aa7b00384bcc025454c384dfa4ca"
 metafile = true
+
+[[files]]
+file = "schematics/castillo.schem"
+hash = "8e1bdc3edb4c38ffc1f3932d68daf15fe999e36638ca2cb7ed81c29d70ae92c3"
