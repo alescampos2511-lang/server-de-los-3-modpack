@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Plano del castillo</title>
-<meta name="claude:search" content="Plano de un castillo grande para Minecraft de 121 por 121 bloques, visto desde arriba bloque por bloque: foso, doble muralla con once torres redondas de 15 de diámetro, puerta principal con puente, puerta interior, torre del homenaje gótica con aguja, gran salón, capilla, plaza con fuente, jardín, cocina, establos, herrería, cuartel, granero, huertos, mercado y campo de entrenamiento. Se cambia entre capas, se hace zoom, se toca un bloque para ver su material y su coordenada en el mundo, y se ven el alzado y la lista de materiales. Estilo de plano azul con bloques de colores.">
+<meta name="claude:search" content="Plano de un castillo grande para Minecraft de 121 por 121 bloques con un barrio de granjas amurallado al lado (207 por 121 en total), visto desde arriba bloque por bloque: foso, doble muralla con once torres redondas, torre del homenaje gótica, edificios con entramado de madera recargados en las murallas (gran salón, capilla, cocina, cuerpo de guardia, cuartel, establos, herrería, granero, panadería) y granjas de hierro, aldeanos, comercio, monstruos y experiencia, animales, cultivos, árboles, adoquín, hornos, cañas y bambú. Se cambia entre capas, se hace zoom, se toca un bloque para ver su material y su coordenada en el mundo, y se ven el alzado y la lista de materiales. Estilo de plano azul con bloques de colores.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
@@ -20,12 +20,12 @@ h2{font-size:clamp(24px,3vw,32px)}
 p{margin:0 0 12px;max-width:72ch}
 .lead{color:var(--soft)}
 .lead b{color:var(--ink)}
-.main{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:24px;align-items:start;margin-top:18px}
-@media(max-width:900px){.main{grid-template-columns:minmax(0,1fr)}}
+.main{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-items:start;margin-top:18px}
+.main>.side{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
 .mapcard{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:10px}
 .zoom{display:flex;gap:8px;align-items:center;margin-bottom:10px;flex-wrap:wrap}
 .zoom span{color:var(--soft);font-size:14px}
-#wrap{overflow:auto;max-height:82vh;border-radius:6px}
+#wrap{overflow:auto;max-height:86vh;border-radius:6px}
 canvas{display:block;touch-action:manipulation;cursor:crosshair}
 .side{display:grid;gap:16px}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
@@ -67,13 +67,18 @@ input[type=range]{width:100%;min-height:44px;accent-color:var(--acc);padding:0;b
 .ideas{margin:12px 0 0;padding-left:20px;display:grid;gap:8px;max-width:80ch}
 .ideas b{color:var(--ink)}
 .ideas li{color:var(--soft)}
+.farms{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-top:16px}
+.farms .card p{font-size:15px;color:var(--soft);margin:0 0 8px}
+.farms .card p b{color:var(--ink)}
+.farms h3{font-size:18px}
+.warn{border-left:4px solid var(--acc);padding:10px 14px;background:var(--panel);border-radius:6px;margin-top:16px;max-width:90ch}
 </style>
 </head>
 <body>
 <section class="band">
 <div class="in">
 <h1>Plano del castillo</h1>
-<p class="lead"><b>121 × 121 bloques</b>, con un foso alrededor y doble muralla con 11 torres de 15 bloques de diámetro. Entre las dos murallas están los establos, la herrería, el cuartel, el granero, los huertos, el mercado y el campo de entrenamiento. En el centro están la torre del homenaje, el gran salón, la capilla, la cocina, el jardín y una plaza con fuente. Usa el zoom y toca un bloque para ver qué va ahí.</p>
+<p class="lead"><b>207 × 121 bloques en total.</b> A la izquierda, el castillo de 121 × 121 con foso y doble muralla. Los edificios ya no flotan en el patio: cada uno se recarga en la muralla, con su techo inclinado hacia afuera, como en los castillos de verdad, y deja libre el centro. A la derecha, cruzando el foso por la puerta de las granjas, está el <b>barrio de las granjas</b>, con su propia muralla: hierro y aldeanos arriba a la izquierda, monstruos y experiencia arriba a la derecha, animales y cultivos abajo a la izquierda, y madera, piedra y hornos abajo a la derecha. Usa el zoom y toca un bloque para ver qué va ahí.</p>
 <div class="main">
 <div class="mapcard">
 <div class="zoom">
@@ -116,6 +121,35 @@ input[type=range]{width:100%;min-height:44px;accent-color:var(--acc);padding:0;b
 </div>
 </section>
 
+<section class="band" style="background:#0f2b48">
+<div class="in">
+<h2>Barrio de las granjas</h2>
+<p class="lead">La parte técnica. Se entra por la puerta de las granjas, en la muralla este, y un puente cruza el foso. Las granjas vienen completas en BuildPrint, bloque por bloque. Lo único que no se puede guardar en el plano son los animales, los aldeanos y el zombi: esos los llevas tú.</p>
+<div class="farms">
+<div class="card"><h3>Granja de hierro</h3>
+<p>Una cápsula de vidrio con <b>3 camas</b> flota sobre una plataforma de 13 × 13 con agua. Al lado, en su jaula de vidrio, va un <b>zombi con nombre</b> (usa una etiqueta para que no desaparezca). Los aldeanos se asustan al verlo y llaman gólems.</p>
+<p>El agua lleva a los gólems al hueco de 2 × 2 del centro. Caen, la <b>cuchilla de lava</b> (lava encima de carteles) los mata, y el hierro cae a las tolvas y al cofre. El cofre se abre desde el cuarto de abajo.</p>
+<p>Se sube por la escalera de la esquina y, por otra escalera, al puente de vidrio que llega a la cápsula.</p></div>
+<div class="card"><h3>Criadero y sala de comercio</h3>
+<p><b>Criadero:</b> lleva 2 aldeanos, uno granjero. El compostador y el cultivo de zanahoria le dan comida para compartir, y las camas libres dejan que nazcan bebés. La salida es una puerta de valla, porque los aldeanos no la saben abrir.</p>
+<p><b>Comercio:</b> 12 celdas de 1 × 1 con su mesa de trabajo atrás. El mostrador y el techo bajo no dejan que el aldeano se salga, y le compras por el hueco de arriba del mostrador.</p></div>
+<div class="card"><h3>Monstruos y experiencia</h3>
+<p>Arriba, un piso a oscuras con <b>4 canales de agua en cruz</b> que llevan a los monstruos al hueco del centro. Caen 22 bloques y llegan con medio corazón.</p>
+<p>Abajo, por la ventana con losa, los rematas de un golpe y la experiencia es tuya. Las cosas que sueltan caen a las tolvas y al cofre. Al lado, la sala de encantamientos ya trae los 15 libreros a la distancia justa.</p></div>
+<div class="card"><h3>Animales y cultivos</h3>
+<p><b>Corrales</b> de vacas, ovejas y cerdos (con su charco de barro), con bebederos, heno y faroles para que no aparezcan monstruos de noche.</p>
+<p><b>Gallinero:</b> las gallinas se paran sobre una fila de tolvas y los huevos se van solos al cofre.</p>
+<p><b>Campos:</b> trigo, zanahoria, papa y betabel. Hay un canal de agua cada 9 bloques, que es lo que alcanza a regar.</p></div>
+<div class="card"><h3>Madera, piedra y hornos</h3>
+<p><b>Árboles:</b> 42 abedules a 5 bloques uno de otro, porque el abedul no se ramifica y es fácil de talar. Lleva faroles entre los árboles.</p>
+<p><b>Cantera:</b> 10 generadores de adoquín (lava | adoquín | hueco más hondo | agua). La lava va tapada con una losa.</p>
+<p><b>Hornos:</b> 16 hornos con cofre arriba, tolva, horno, tolva y cofre al frente. El combustible entra por atrás.</p>
+<p><b>Cañas y bambú</b> para papel, libreros y combustible.</p></div>
+</div>
+<p class="warn"><b>Antes de construirlas en el server:</b> son los diseños clásicos, pero no los he probado dentro del juego. Arma primero la granja de hierro y la de monstruos en un mundo creativo con la misma versión, y fíjate que los gólems y los monstruos sí caigan al hueco.</p>
+</div>
+</section>
+
 <section class="band" style="background:#102e4e">
 <div class="in">
 <h2>Torres con personalidad</h2>
@@ -145,14 +179,15 @@ input[type=range]{width:100%;min-height:44px;accent-color:var(--acc);padding:0;b
 </div>
 </div>
 </div>
-<h3 style="margin-top:32px;font-size:20px">Ideas para el resto del castillo</h3>
+<h3 style="margin-top:32px;font-size:20px">Detalles que ya vienen en el plano 3D</h3>
 <ul class="ideas">
-<li><b>Muralla exterior:</b> contrafuertes por fuera cada 12 bloques (2 de ancho, salen 1 bloque y suben hasta la mitad), una cornisa de escaleras invertidas bajo las almenas y estandartes rojos colgando entre contrafuertes.</li>
-<li><b>Almenas:</b> alterna almenas de 1 y de 2 bloques de alto para que la silueta no quede pareja.</li>
-<li><b>Puerta principal:</b> matacanes sobre el arco, un estandarte a cada lado y el puente de abeto con cadenas.</li>
-<li><b>Combina con el centro:</b> usa pizarra profunda y piedra negra en los marcos de las dos puertas, así el estilo gótico de la torre del homenaje se repite al entrar.</li>
-<li><b>Textura:</b> revuelve un 10 % de ladrillos agrietados y musgosos en los muros, más cerca del suelo y del foso, para que se vea viejo.</li>
-<li><b>De noche:</b> faroles cada 8 bloques en el camino de ronda y en las puertas.</li>
+<li><b>Murallas:</b> contrafuertes por fuera cada 12 bloques, una cornisa de escaleras invertidas bajo el camino de ronda, aspilleras y estandartes rojos entre los contrafuertes.</li>
+<li><b>Almenas:</b> cada tercera almena lleva un murete encima, para que la silueta no quede pareja.</li>
+<li><b>Puertas:</b> matacanes de escaleras invertidas sobre el arco y piedra negra pulida en el marco, para que el gótico de la torre del homenaje se repita al entrar.</li>
+<li><b>Textura:</b> ladrillos musgosos y agrietados revueltos, más musgo cerca del suelo y del foso.</li>
+<li><b>Torres:</b> cada torre trae su escalera de mano hasta la azotea o el ático; en las de esquina se sale al parapeto por una puertita en el techo.</li>
+<li><b>Edificios:</b> ventanas entre poste y poste, puertas de roble oscuro, chimeneas con fogata encima que echa humo, faroles colgando del techo y muebles: camas, mesas con sillas, trono, bancas, altar, yunques, hornos y barriles.</li>
+<li><b>De noche:</b> faroles en el camino de ronda cada 8 bloques y faroles de poste en los caminos y corrales.</li>
 </ul>
 </div>
 </section>
@@ -160,8 +195,8 @@ input[type=range]{width:100%;min-height:44px;accent-color:var(--acc);padding:0;b
 <section class="band elev">
 <div class="in">
 <h2>Fachada sur, vista desde fuera</h2>
-<p class="lead">Al frente quedan el foso, el puente, la muralla exterior y las torres de esquina. Detrás, más oscuras, se ven la muralla interior, sus torres y la torre del homenaje. Las alturas de las torres incluyen el techo y el estandarte.</p>
-<svg id="el" viewBox="-1 -69 123 71" role="img" aria-label="Alzado de la fachada sur del castillo"></svg>
+<p class="lead">Al frente quedan el foso, el puente, la muralla exterior y las torres de esquina. Detrás, más oscuras, se ven la muralla interior, sus torres y la torre del homenaje. A la derecha, la muralla baja del barrio de las granjas. Las alturas de las torres incluyen el techo y el estandarte.</p>
+<svg id="el" viewBox="-1 -69 209 71" role="img" aria-label="Alzado de la fachada sur del castillo"></svg>
 <div class="heights">
 <div><b>14</b>Muralla exterior</div>
 <div><b>18</b>Puerta principal</div>
@@ -171,6 +206,8 @@ input[type=range]{width:100%;min-height:44px;accent-color:var(--acc);padding:0;b
 <div><b>24</b>Puerta interior</div>
 <div><b id="h-torreI">48</b>Torres interiores</div>
 <div><b id="h-homenaje">65</b>Torre del homenaje</div>
+<div><b>9</b>Muralla del barrio</div>
+<div><b>14</b>Torres de vigilancia</div>
 </div>
 </div>
 </section>
@@ -182,14 +219,15 @@ input[type=range]{width:100%;min-height:44px;accent-color:var(--acc);padding:0;b
 <div class="tot" id="tot"></div>
 <h2 style="margin-top:36px">En qué orden construirlo</h2>
 <ol class="steps">
-<li><b>Aplana y marca</b><span>Deja plano un cuadro de 121 × 121. Marca con lana las cuatro esquinas, el centro (bloque 60, 60) y las esquinas de las dos murallas.</span></li>
+<li><b>Aplana y marca</b><span>Deja plano un rectángulo de 207 × 121. Marca con lana las cuatro esquinas, el centro del castillo (bloque 60, 60) y las esquinas de las murallas.</span></li>
 <li><b>Foso</b><span>Cava el foso de 5 de ancho y 3 de hondo. Llénalo de agua y deja el hueco del puente.</span></li>
 <li><b>Cimientos</b><span>Cava un bloque hacia abajo y rellena con adoquín la huella de murallas, torres y edificios.</span></li>
-<li><b>Muralla exterior</b><span>Primero las 7 torres; luego la muralla de 3 de grueso entre ellas y la puerta principal con el puente.</span></li>
+<li><b>Muralla exterior</b><span>Primero las 7 torres; luego la muralla de 3 de grueso entre ellas, la puerta principal y la puerta de las granjas, cada una con su puente.</span></li>
 <li><b>Muralla interior</b><span>Las 4 torres interiores, la muralla de 20 de alto y la puerta interior.</span></li>
 <li><b>Torre del homenaje</b><span>Cuerpo de 23 × 23 con esquinas recortadas, contrafuertes y 4 torrecillas octagonales. Encima, la torre central de 13 × 13 con su aguja. Síguela capa por capa en la pestaña de arriba.</span></li>
-<li><b>Edificios</b><span>Gran salón, capilla, cocina y, en el patio exterior, establos, herrería, cuartel y granero.</span></li>
-<li><b>Detalles</b><span>Caminos, huertos, mercado, jardín, fuente y, al final, las almenas en todo lo alto.</span></li>
+<li><b>Edificios adosados</b><span>Zócalo de adoquín, postes de tronco cada 4 bloques, relleno de calcita y techo de una sola caída. Los de adentro llevan tejas de pizarra; los de afuera, abeto.</span></li>
+<li><b>Barrio de las granjas</b><span>Primero la muralla baja y las 4 torres de vigilancia. Luego la granja de hierro y la de árboles (dan material para todo lo demás), y al final los corrales y campos.</span></li>
+<li><b>Detalles</b><span>Contrafuertes, cornisas, aspilleras, estandartes, faroles y almenas de dos alturas. En BuildPrint ya vienen todos puestos.</span></li>
 </ol>
 <p class="note" style="margin-top:16px">Con los mods del server: Chunky ya generó el terreno. Rechiseled te da variantes talladas del ladrillo para decorar, y los de Macaw's tienen puertas, ventanas, techos y puentes que le quedan muy bien.</p>
 </div>
@@ -197,32 +235,50 @@ input[type=range]{width:100%;min-height:44px;accent-color:var(--acc);padding:0;b
 
 <script>
 {
-const N=121;
+const NX=207,NZ=121;
 const B={
 gr:['Pasto (no se toca)','#2f6b3f'],sb:['Ladrillos de piedra','#9aa3ab'],cb:['Adoquín','#6d7378'],
 pl:['Tablones de roble oscuro','#6b4a2e'],lg:['Tronco de roble oscuro','#3e2a1a'],pa:['Camino de tierra','#b08a55'],
-wa:['Agua','#3f7be0'],dr:['Hueco de puerta (aire)','#f2e6c8'],po:['Rastrillo (barrotes de hierro)','#1d2125'],
-st:['Escaleras','#d0b27a'],fe:['Valla de roble oscuro','#8a6038'],hy:['Fardo de heno','#e1c13c'],
-fu:['Horno y yunque','#40464c'],be:['Cama','#b8433f'],al:['Altar (bloque de cuarzo)','#efe9df'],
+wa:['Agua','#3f7be0'],dr:['Puerta o hueco','#f2e6c8'],po:['Rastrillo (barrotes de hierro)','#1d2125'],
+st:['Escaleras (bancas)','#d0b27a'],fe:['Valla de roble oscuro','#8a6038'],hy:['Fardo de heno','#e1c13c'],
+fu:['Horno','#40464c'],be:['Cama','#b8433f'],al:['Altar (bloque de cuarzo)','#efe9df'],
 fl:['Flores','#e86fb0'],hj:['Seto (hojas de roble)','#2c8a3c'],fa:['Tierra de cultivo','#5a3b22'],
-pm:['Puesto del mercado (lana de colores)','#e0703a'],ar:['Arena','#d9c487'],dn:['Diana (blanco de paja)','#f5f0e0'],
+pm:['Puesto del mercado (lana de colores)','#e0703a'],ar:['Arena','#d9c487'],dn:['Diana (sobre heno)','#f5f0e0'],
 pu:['Puente (tablones de abeto)','#7a5634'],
-me:['Almena (ladrillos de piedra)','#d6dde3'],ws:['Camino de ronda (losas de piedra)','#7b848c'],
-rf:['Techo (escaleras de abeto)','#8c4a32'],no:['Nada en esta capa',null],
+me:['Almena (ladrillos de piedra)','#d6dde3'],ws:['Camino de ronda (piedra lisa)','#7b848c'],
+rf:['Techo de escaleras','#8c4a32'],no:['Nada en esta capa',null],
 mu:['Adoquín musgoso (zócalo)','#6f7f5e'],kb:['Ladrillos de pizarra profunda','#4b4652'],kp:['Pizarra profunda pulida','#5c5662'],
 pb:['Ladrillos de piedra negra pulida','#38303a'],lz:['Vidrio con luz detrás (linterna del mar)','#cdf2dc'],rn:['Ladrillos del Nether rojos','#8e2a2a'],rr:['Vidrio tintado rojo (rosetón)','#d0453a'],mb:['Ladrillos de piedra musgosos','#7f9070'],ck:['Ladrillos de piedra agrietados','#878f96'],es:['Escaleras de ladrillo de piedra','#aab2b9'],cr:['Ladrillos de piedra cincelados','#bcc3c9'],
 mn:['Escaleras de ladrillo invertidas (ménsulas)','#838c94'],tj:['Tejas de pizarra profunda','#3b404c'],tp:['Prismarina oscura','#2e6b66'],
-ab:['Tablones de abeto','#6e4f33'],ea:['Escaleras de abeto','#4f3722'],vi:['Panel de vidrio','#a8d8f0'],ag:['Aspillera (hueco de aire)','#14181c'],ba:['Estandarte','#c8352b']};
+ab:['Tablones de abeto','#6e4f33'],ea:['Escaleras de abeto','#4f3722'],vi:['Panel de vidrio','#a8d8f0'],ag:['Aspillera (hueco de aire)','#14181c'],ba:['Estandarte','#c8352b'],
+en:['Entramado (troncos y calcita)','#ddd5c4'],ld:['Escalera de mano','#c9a36b'],hp:['Tolva','#4d5257'],ch:['Cofre','#b07a2a'],
+la:['Lava (tapada con una losa)','#ff7a1a'],gl:['Vidrio','#bfe6f5'],bs:['Librero','#8a5a2e'],em:['Mesa de encantamientos','#5b2a86'],
+yu:['Yunque','#3c3f44'],cm:['Mesa de crafteo','#a0703f'],bl:['Barril','#8b6440'],ah:['Ahumador','#5a5550'],ca:['Caldero con agua','#3a5f8a'],
+cp:['Compostador','#7a5a2e'],ln:['Atril','#b08550'],mt:['Mesa (losa de roble oscuro)','#5a3d24'],si:['Silla (escalera de roble oscuro)','#9a7550'],
+cn:['Chimenea (ladrillos)','#a0523d'],fg:['Fogata','#ff9a3c'],sp:['Retoño de abedul','#7cc05a'],cz:['Caña de azúcar','#9ad36b'],bm:['Bambú','#5f8f22'],
+tr:['Árbol (roble)','#1f5a26'],pv:['Puerta de valla','#c08a4a'],fr:['Farol (valla y linterna)','#ffd27a'],
+ti:['Tierra','#7a5433'],lo:['Barro','#4e4038'],ad:['Lugar del aldeano','#7fc38a'],tb:['Mesa de trabajo del aldeano','#c9955a'],mo:['Mostrador (tablones de abeto)','#9c7a52'],
+hf:['Alto horno','#4a4e55'],mh:['Mesa de herrería','#3a3048'],am:['Afiladora','#8a8a8a'],lv:['Caldero con lava','#e0601a'],tn:['Trono','#d4a017'],
+ap:['Alfombra roja','#b02a2a'],cg:['Aquí sale el adoquín','#8d9399'],ho:['Hueco un bloque más hondo','#0d1114'],co:['Cortapiedras','#7c8288'],
+hm:['Bajada a la mina','#1a1410'],cw:['Muro de adoquín','#5d6266']};
 const Z={muroE:'Muralla exterior',torreE:'Torre exterior',torreM:'Torre de muralla',puertaE:'Puerta principal',
-muroI:'Muralla interior',torreI:'Torre interior',puertaI:'Puerta interior',homenaje:'Torre del homenaje',
-salon:'Gran salón',capilla:'Capilla',jardin:'Jardín',plaza:'Plaza de la fuente',cocina:'Cocina',establo:'Establos',herreria:'Herrería',
-cuartel:'Cuartel',granero:'Granero',pozo:'Pozo',huerto:'Huertos',mercado:'Mercado',campo:'Campo de entrenamiento',foso:'Foso',puente:'Puente'};
-const H={muroE:14,torreE:30,torreM:27,puertaE:18,muroI:20,torreI:34,puertaI:24,homenaje:26,salon:10,capilla:12,cocina:6,herreria:6,cuartel:6,granero:6};
-const FL={torreE:4,torreM:3,torreI:5,puertaE:3,puertaI:4,homenaje:3,salon:1,capilla:1,cocina:1,cuartel:2,granero:1};
-const SOLID=Object.keys(H),ROOF=['salon','capilla','cocina','herreria','cuartel','granero'];
+muroI:'Muralla interior',torreI:'Torre interior',puertaI:'Puerta interior',puertaF:'Puerta de las granjas',homenaje:'Torre del homenaje',
+salon:'Gran salón',capilla:'Capilla',jardin:'Jardín',plaza:'Patio de armas',cocina:'Cocina',guardia:'Cuerpo de guardia',
+establo:'Establos',herreria:'Herrería',cuartel:'Cuartel',granero:'Granero',panaderia:'Panadería',pozo:'Pozo',huerto:'Huerto y frutales',
+mercado:'Mercado',tiro:'Campo de tiro',foso:'Foso',puente:'Puente',
+muroG:'Muralla del barrio',torreG:'Torre de vigilancia',hierro:'Granja de hierro',criadero:'Criadero de aldeanos',comercio:'Sala de comercio',
+mobs:'Granja de monstruos y experiencia',encant:'Sala de encantamientos',mina:'Entrada a la mina',vacas:'Corral de vacas',ovejas:'Corral de ovejas',
+cerdos:'Chiquero',pollos:'Gallinero',cultivos:'Campos de cultivo',bosque:'Granja de árboles',cantera:'Cantera (generadores de adoquín)',
+hornos:'Hornos',canas:'Cañas y bambú'};
+// Alto de muros y torres; en los edificios adosados es la altura del alero.
+const H={muroE:14,torreE:30,torreM:27,puertaE:18,muroI:20,torreI:34,puertaI:24,puertaF:16,homenaje:26,muroG:9,torreG:14,
+salon:8,capilla:8,cocina:6,guardia:6,cuartel:5,establo:5,herreria:5,granero:6,panaderia:5,
+hierro:22,mobs:27,criadero:5,comercio:6,encant:6,mina:4,pollos:5};
+const FL={torreE:4,torreM:3,torreI:5,torreG:3,puertaE:3,puertaI:4,puertaF:3,homenaje:3,hierro:2,mobs:2};
+const SOLID=Object.keys(H),ROOF=['salon','capilla','cocina','guardia','cuartel','establo','herreria','granero','panaderia','criadero','comercio','encant','mina','pollos'];
 
-const g=[...Array(N)].map(()=>Array(N).fill('gr')),s=[...Array(N)].map(()=>Array(N).fill(''));
-const put=(x,z,t,k)=>{if(x>=0&&z>=0&&x<N&&z<N){g[z][x]=t;if(k!==undefined)s[z][x]=k}};
+const g=[...Array(NZ)].map(()=>Array(NX).fill('gr')),s=[...Array(NZ)].map(()=>Array(NX).fill(''));
+const put=(x,z,t,k)=>{if(x>=0&&z>=0&&x<NX&&z<NZ){g[z][x]=t;if(k!==undefined)s[z][x]=k}};
 const rect=(a,b,c,d,t,k)=>{for(let z=b;z<=d;z++)for(let x=a;x<=c;x++)put(x,z,t,k)};
 const ring=(a,b,c,d,t,k)=>{for(let z=b;z<=d;z++)for(let x=a;x<=c;x++)if(x==a||x==c||z==b||z==d)put(x,z,t,k)};
 const RECTS=[];
@@ -235,37 +291,51 @@ for(let dz=-R-1;dz<=R+1;dz++)for(let dx=-R-1;dx<=R+1;dx++){const d=dx*dx+dz*dz,x
 if(d<=ro)put(x,z,d>ri?'sb':'pl',k);
 else if(d<=rt&&g[z]&&(g[z][x]=='gr'||(g[z][x]=='wa'&&s[z][x]=='foso')))put(x,z,'mu',k)}
 for(let i=0;i<=R+2;i++){const x=cx+px*o+ax*i,z=cz+pz*o+az*i;if(s[z]?.[x]==k&&(g[z][x]=='sb'||g[z][x]=='mu'))put(x,z,'dr')}
-put(cx-ax,cz-az,'st');put(cx-2*ax,cz-2*az,'st');put(cx-2*ax+az,cz-2*az+ax,'st');
+put(cx,cz-(k=='torreM'?5:4),'ld');
 TOW.push([cx,cz,r,k]);
 }
-function gate(a,b,c,d,k){
-bldg(a,b,c,d,k);const m=Math.round((b+d)/2);
-rect(57,b+1,57,d-1,'sb');rect(63,b+1,63,d-1,'sb');rect(58,b,62,d,'pa');
-rect(58,b,62,b,'po');rect(58,d,62,d,'po');put(57,m,'dr');put(63,m,'dr');
-[[a+1,b+1],[a+2,b+1],[c-1,b+1],[c-2,b+1]].forEach(([x,z])=>put(x,z,'st'));
+// Torre cuadrada de 7 × 7 para el barrio; la puerta da hacia adentro del barrio.
+const TOWG=[];
+function sqTower(x0,z0,k,south){rect(x0,z0,x0+6,z0+6,'pl',k);ring(x0,z0,x0+6,z0+6,'sb',k);
+put(x0+3,south?z0:z0+6,'dr',k);put(x0+3,south?z0+5:z0+1,'ld',k);TOWG.push([x0,z0,!!south])}
+// Puerta fortificada: ax 'z' se cruza de norte a sur por x = m0; ax 'x' de oeste a este por z = m0.
+function gate(a,b,c,d,k,ax,m0){
+bldg(a,b,c,d,k);
+const P=(u,v,t)=>ax=='z'?put(u,v,t):put(v,u,t);
+const [u0,u1,v0,v1]=ax=='z'?[a,c,b,d]:[b,d,a,c],m=Math.round((v0+v1)/2);
+for(let v=v0+1;v<v1;v++){P(m0-3,v,'sb');P(m0+3,v,'sb')}
+for(let v=v0;v<=v1;v++)for(let u=m0-2;u<=m0+2;u++)P(u,v,v==v0||v==v1?'po':'pa');
+P(m0-3,m,'dr');P(m0+3,m,'dr');
+for(const u of [u0+1,u0+2,u1-1,u1-2])P(u,v0+1,'st');
 }
+// Edificio adosado: el fondo es la propia muralla. f = lado del frente; los postes van cada 4 bloques.
+const LEAN=[],BEDS=[];
+function lean(k,a,b,c,d,f,doors){
+rect(a,b,c,d,'pl',k);
+const ew=f=='e'||f=='w',D=ew?c-a+1:d-b+1,W=ew?d-b:c-a;
+const dep=(x,z)=>f=='e'?c-x:f=='w'?x-a:f=='s'?d-z:z-b;
+for(let z=b;z<=d;z++)for(let x=a;x<=c;x++){
+const i=dep(x,z),side=ew?(z==b||z==d):(x==a||x==c),u=ew?z-b:x-a;
+if(i==0)put(x,z,u%4==0||u==W?'lg':'en',k);else if(side)put(x,z,i%4==0||i==D-1?'lg':'en',k)}
+for(const [x,z] of doors)put(x,z,'dr',k);
+LEAN.push({k,a,b,c,d,f,e:H[k],D});
+}
+const bed=(hx,hz,fx,fz)=>{put(hx,hz,'be');put(fx,fz,'be');BEDS.push([hx,hz,fx,fz])};
+const lamp=(x,z)=>{if(g[z]?.[x]=='gr'&&!s[z][x])put(x,z,'fr')};
 
-// foso
+// ---------- Castillo ----------
 rect(2,2,118,6,'wa','foso');rect(2,114,118,118,'wa','foso');rect(2,2,6,118,'wa','foso');rect(114,2,118,118,'wa','foso');
-// muralla exterior y sus torres
 rect(8,8,112,10,'sb','muroE');rect(8,110,112,112,'sb','muroE');rect(8,8,10,112,'sb','muroE');rect(110,8,112,112,'sb','muroE');
 tower(9,9,7.5,'torreE',[0,1,2,1,0]);tower(111,9,7.5,'torreE',[0,1,2,-1,0]);
 tower(9,111,7.5,'torreE',[0,-1,2,1,0]);tower(111,111,7.5,'torreE',[0,-1,2,-1,0]);
 tower(60,9,7.5,'torreM',[0,0,0,0,1]);tower(9,60,7.5,'torreM',[0,0,0,1,0]);tower(111,60,7.5,'torreM',[0,0,0,-1,0]);
-gate(50,104,70,113,'puertaE');rect(58,114,62,118,'pu','puente');
-// muralla interior
+gate(50,104,70,113,'puertaE','z',60);rect(58,114,62,118,'pu','puente');
+gate(104,29,113,41,'puertaF','x',35);rect(114,33,118,37,'pu','puente');rect(119,33,120,37,'pa');
 rect(30,30,90,32,'sb','muroI');rect(30,88,90,90,'sb','muroI');rect(30,30,32,90,'sb','muroI');rect(88,30,90,90,'sb','muroI');
 tower(31,31,7.5,'torreI',[0,1,2,1,0]);tower(89,31,7.5,'torreI',[0,1,2,-1,0]);
 tower(31,89,7.5,'torreI',[0,-1,2,1,0]);tower(89,89,7.5,'torreI',[0,-1,2,-1,0]);
-gate(52,84,68,92,'puertaI');
-// patio interior
-bldg(76,39,86,61,'salon');for(let z=43;z<=59;z+=4){put(78,z,'lg');put(84,z,'lg')}rect(80,61,82,61,'dr');
-bldg(34,39,44,55,'capilla');rect(38,41,40,41,'al');for(const z of [45,47,49,51]){rect(36,z,37,z,'st');rect(41,z,42,z,'st')}rect(38,55,40,55,'dr');
-rect(35,69,49,82,'gr','jardin');ring(35,69,49,82,'hj','jardin');rect(41,69,43,69,'dr');
-for(let x=38;x<=46;x+=4)for(let z=71;z<=79;z+=4)put(x,z,'fl');
-rect(52,69,68,80,'cb','plaza');ring(57,71,63,77,'sb','plaza');rect(58,72,62,76,'wa','plaza');put(60,74,'sb');
-bldg(72,69,85,80,'cocina');rect(77,69,79,69,'dr');[[73,79],[74,79],[75,79]].forEach(([x,z])=>put(x,z,'fu'));
-rect(38,66,85,68,'pa');rect(59,81,61,83,'pa');rect(80,62,82,65,'pa');rect(38,56,40,65,'pa');rect(59,65,61,65,'pa');
+gate(52,84,68,92,'puertaI','z',60);
+
 // Torre del homenaje gótica: modelo bloque por bloque (dx, dz desde el centro; y desde el suelo).
 const oct=(ax,az,h)=>h>=0&&ax<=h&&az<=h&&ax+az<=Math.floor(h*1.7);
 const KS=[5,5,5,4,4,4,3,3,3,2,2,2,1,1,1,0,0],CS=[3,3,3,2,2,2,2,1,1,1,1,0,0],RS=[9,9,8,8,7,7];
@@ -334,50 +404,136 @@ for(let dz=-17;dz<=17;dz++)for(let dx=-17;dx<=17;dx++){
 const c=keepCell(dx,dz,0),ax=Math.abs(dx),az=Math.abs(dz),x=60+dx,z=52+dz;
 const inside=(ax<=11&&az<=11&&ax+az<=19)||(Math.abs(ax-11)<=3&&Math.abs(az-11)<=3&&Math.abs(ax-11)+Math.abs(az-11)<=5);
 if(c)put(x,z,c,'homenaje');else if(dz>=10&&dz<=13&&ax<=3)put(x,z,'dr','homenaje');else if(inside)put(x,z,'pl','homenaje')}
-put(71,41,'st');put(49,41,'st');
-// patio exterior
-rect(16,38,27,56,'gr','establo');ring(16,38,27,56,'fe','establo');for(const z of [42,46,50])rect(16,z,20,z,'fe');
-for(const z of [39,43,47,51,55])put(17,z,'hy');rect(27,46,27,48,'dr');
-bldg(14,66,27,78,'herreria','cb');rect(27,72,27,74,'dr');[[15,67],[16,67],[15,68]].forEach(([x,z])=>put(x,z,'fu'));
-bldg(93,38,104,56,'cuartel');rect(93,46,93,48,'dr');for(let z=40;z<=54;z+=2){put(102,z,'be');put(103,z,'be')}
-bldg(93,66,106,78,'granero');rect(93,72,93,74,'dr');rect(101,68,105,76,'hy');
+put(71,41,'st');put(49,41,'st');put(62,43,'ld');
+
+// Patio interior: los edificios se recargan en la muralla y dejan libre el centro.
+lean('salon',33,42,44,64,'e',[[44,53]]);
+for(const z of [45,46,47,48,49,50,56,57,58,59,60,61]){put(38,z,'mt');put(37,z,'si');put(39,z,'si')}
+rect(34,53,43,53,'ap');put(33,53,'tn');put(33,47,'cn');put(34,47,'fg');put(33,59,'cn');put(34,59,'fg');
+lean('cocina',33,66,44,78,'e',[[44,72]]);
+put(33,69,'cn');put(34,69,'fg');put(33,75,'cn');put(34,75,'fg');put(33,70,'ah');put(33,74,'ah');put(33,71,'cm');put(33,72,'ca');put(33,73,'ch');
+for(const [x,z] of [[33,67],[33,77],[43,67],[43,77]])put(x,z,'bl');rect(37,70,38,74,'mt');
+lean('capilla',76,42,87,60,'w',[[76,51]]);
+rect(86,50,86,52,'al');put(85,49,'ln');put(85,53,'ln');rect(77,51,85,51,'ap');
+for(const x of [79,81,83])for(const z of [44,45,46,47,48,54,55,56,57,58])put(x,z,'st');
+lean('guardia',76,64,87,78,'w',[[76,71]]);
+for(const z of [66,68,74,76])bed(87,z,86,z);for(const z of [65,67,75,77])put(87,z,'ch');
+rect(81,70,81,72,'mt');rect(80,70,80,72,'si');rect(82,70,82,72,'si');put(77,65,'ln');put(77,77,'bl');put(87,71,'cm');
+rect(50,69,70,82,'cb','plaza');ring(57,72,63,78,'sb','plaza');rect(58,73,62,77,'wa','plaza');put(60,75,'sb');
+for(const [x,z] of [[53,72],[67,72],[53,79],[67,79]])put(x,z,'tr');for(const [x,z] of [[51,70],[69,70],[51,81],[69,81]])put(x,z,'fr');
+rect(41,33,79,37,'gr','jardin');ring(41,33,79,37,'hj','jardin');for(let x=44;x<=76;x+=4)put(x,35,'fl');
+rect(45,37,45,75,'pa');rect(75,37,75,75,'pa');rect(45,67,75,68,'pa');rect(58,66,62,66,'pa');rect(46,74,49,75,'pa');rect(71,74,74,75,'pa');rect(58,83,62,83,'pa');
+
+// Patio exterior: talleres y bodegas contra la muralla exterior.
+lean('cuartel',11,20,19,50,'e',[[19,30],[19,40]]);
+for(const z of [22,24,26,28,42,44,46,48])bed(11,z,12,z);for(const z of [23,25,27,43,45,47])put(11,z,'ch');
+put(11,35,'cn');put(12,35,'fg');rect(15,32,15,38,'mt');rect(14,32,14,38,'si');rect(16,32,16,38,'si');
+put(18,21,'bl');put(18,49,'bl');put(17,21,'cm');put(18,45,'yu');
+lean('establo',20,101,48,109,'n',[[26,101],[34,101],[42,101]]);
+rect(21,105,47,105,'fe');for(let x=24;x<=44;x+=4)rect(x,106,x,109,'fe');
+for(let x=21;x<=45;x+=4){put(x+1,105,'pv');put(x,109,'hy');put(x+2,109,'ca')}
+put(21,102,'bl');put(47,102,'bl');put(46,102,'cp');
+lean('herreria',72,101,100,109,'n',[[80,101],[92,101]]);
+put(77,109,'cn');put(76,109,'hf');put(78,109,'hf');put(75,109,'lv');put(79,109,'ca');put(77,106,'yu');put(81,106,'yu');
+put(81,109,'mh');put(83,109,'am');put(85,109,'cm');put(87,109,'ch');put(89,109,'ch');for(let x=91;x<=99;x+=2)put(x,109,'bl');
+lean('granero',102,70,109,92,'w',[[102,78],[102,86]]);
+rect(107,71,109,76,'hy');rect(107,86,109,91,'hy');for(const z of [78,80,82,84])put(109,z,'bl');for(const z of [79,81,83])put(109,z,'ch');
+put(103,71,'cp');put(103,91,'cp');put(109,85,'cm');
+lean('panaderia',102,43,109,51,'w',[[102,47]]);
+put(109,47,'cn');put(109,46,'fu');put(109,48,'fu');put(109,45,'ah');put(109,49,'ah');put(109,44,'bl');put(109,50,'bl');
+rect(106,46,106,48,'mt');put(103,44,'cm');put(103,50,'ch');
+rect(11,70,19,100,'ar','tiro');ring(11,70,19,100,'fe','tiro');put(19,85,'pv');for(const x of [13,15,17])put(x,72,'dn');
+rect(40,18,80,28,'gr','huerto');ring(40,18,80,28,'fe','huerto');rect(41,19,59,27,'fa');for(const x of [45,50,55])rect(x,19,x,27,'wa');
+for(const x of [64,70,76])for(const z of [21,25])put(x,z,'tr');put(40,19,'pv');put(80,19,'pv');
+rect(40,93,57,97,'cb','mercado');rect(63,93,80,97,'cb','mercado');
+for(const x of [41,45,49,53,64,68,72,76])rect(x,93,x+2,95,'pm');
 rect(96,60,98,62,'cb','pozo');put(97,61,'wa');
-rect(40,17,80,27,'fa','huerto');ring(40,17,80,27,'fe','huerto');for(const x of [46,52,68,74])rect(x,18,x,26,'wa');
-rect(59,18,61,26,'pa');rect(59,17,61,17,'dr');
-rect(16,99,48,106,'cb','mercado');for(const x of [18,24,30,36,42])for(const z of [100,104])rect(x,z,x+2,z+2,'pm');
-rect(72,99,104,106,'ar','campo');ring(72,99,104,106,'fe','campo');rect(72,101,72,103,'dr');for(const z of [100,102,104])put(102,z,'dn');
-rect(20,97,100,98,'pa');rect(59,99,61,103,'pa');rect(59,93,61,96,'pa');
-rect(28,40,29,81,'pa');rect(20,80,29,81,'pa');rect(20,80,21,96,'pa');
-rect(91,40,92,81,'pa');rect(91,80,100,81,'pa');rect(99,80,100,96,'pa');
+rect(21,19,22,99,'pa');rect(21,98,101,99,'pa');rect(99,19,101,99,'pa');rect(23,19,39,20,'pa');rect(81,19,98,20,'pa');
+rect(59,93,61,103,'pa');rect(102,33,103,37,'pa');
+for(const [x,z] of [[20,30],[20,40],[20,85],[26,100],[34,100],[42,100],[80,100],[92,100]])put(x,z,'pa');
+for(const z of [30,45,60,75,90])lamp(23,z);for(const z of [45,70,85])lamp(98,z);
+
+// ---------- Barrio de las granjas, al este del foso ----------
+rect(121,2,206,3,'sb','muroG');rect(121,117,206,118,'sb','muroG');rect(121,2,122,118,'sb','muroG');rect(205,2,206,118,'sb','muroG');
+rect(121,33,122,37,'pa','muroG');
+sqTower(121,0,'torreG');sqTower(200,0,'torreG');sqTower(121,114,'torreG',1);sqTower(200,114,'torreG',1);
+rect(123,33,128,37,'pa');rect(129,34,204,36,'pa');rect(163,4,165,116,'pa');rect(123,78,162,79,'pa');rect(143,37,144,116,'pa');
+rect(166,71,204,73,'pa');rect(186,74,187,112,'pa');
+// Aldeanos: granja de hierro, criadero y sala de comercio.
+bldg(127,8,145,26,'hierro','cb');
+ring(135,16,138,19,'sb','hierro');rect(136,17,137,17,'hp','hierro');rect(136,18,137,18,'ch','hierro');
+put(136,19,'dr');put(137,19,'dr');put(128,24,'ld');put(136,26,'dr');rect(136,27,137,33,'pa');
+bldg(148,8,161,16,'criadero','cb');rect(150,10,154,14,'fa');put(152,12,'wa');put(156,12,'cp');
+bed(157,9,157,10);bed(159,9,159,10);bed(158,13,158,14);put(154,16,'pv');put(151,9,'ad');put(152,15,'ad');
+rect(146,17,155,17,'pa');rect(146,18,147,33,'pa');
+bldg(148,18,161,31,'comercio','cb');
+for(const z of [19,21,23,25,27,29]){put(149,z,'tb');put(150,z,'ad');put(151,z,'mo');put(158,z,'mo');put(159,z,'ad');put(160,z,'tb')}
+for(const z of [20,22,24,26,28,30]){rect(149,z,151,z,'sb');rect(158,z,160,z,'sb')}
+put(154,31,'dr');put(155,31,'dr');rect(154,32,155,33,'pa');
+// Monstruos y experiencia, encantamientos y mina.
+bldg(178,6,197,25,'mobs','cb');ring(186,14,189,17,'sb','mobs');rect(187,15,188,16,'hp','mobs');rect(187,17,188,17,'ch','mobs');
+put(187,25,'dr');rect(187,26,188,33,'pa');
+bldg(167,9,175,22,'encant','pl');ring(169,11,173,15,'bs','encant');put(171,15,'pl');put(171,13,'em');
+put(168,20,'yu');put(174,20,'am');put(169,21,'ch');put(173,21,'ch');put(168,17,'ln');put(174,17,'ln');put(171,22,'dr');rect(171,23,171,33,'pa');
+bldg(198,26,204,31,'mina','cb');put(201,28,'hm');put(201,31,'dr');rect(201,32,201,33,'pa');
+// Animales.
+rect(124,40,141,58,'gr','vacas');ring(124,40,141,58,'fe','vacas');put(132,40,'pv');rect(132,37,132,39,'pa');
+put(126,42,'ca');put(127,42,'ca');put(139,56,'hy');put(140,56,'hy');put(140,55,'hy');put(128,49,'fr');put(136,49,'fr');
+rect(146,40,161,58,'gr','ovejas');ring(146,40,161,58,'fe','ovejas');put(153,40,'pv');rect(153,37,153,39,'pa');
+put(148,42,'ca');put(159,56,'hy');put(158,56,'hy');put(150,49,'fr');put(157,49,'fr');
+rect(124,61,141,76,'gr','cerdos');ring(124,61,141,76,'fe','cerdos');put(141,69,'pv');put(142,69,'pa');
+rect(129,65,135,71,'lo','cerdos');put(126,63,'ca');put(138,64,'fr');put(127,74,'hy');
+bldg(146,61,161,76,'pollos','pl');
+for(const z of [64,70]){rect(149,z,158,z,'hp');put(148,z,'ch');rect(148,z-1,159,z-1,'gl');rect(148,z+1,159,z+1,'gl');put(159,z,'gl')}
+put(153,76,'dr');put(153,77,'pa');put(160,74,'bl');put(147,74,'cp');
+for(const [a,b,ws] of [[124,141,[128,137]],[146,161,[150,158]]]){rect(a,81,b,112,'fa','cultivos');for(const w of ws)rect(w,81,w,112,'wa','cultivos')}
+// Materiales: árboles, adoquín, hornos, cañas y bambú.
+rect(167,40,204,70,'ti','bosque');ring(167,40,204,70,'fe','bosque');put(167,55,'pv');put(166,55,'pa');
+for(let x=170;x<=200;x+=5)for(let z=43;z<=68;z+=5)put(x,z,'sp');
+for(const x of [172,182,192])for(const z of [45,55,65])put(x,z,'fr');
+rect(167,74,185,92,'cb','cantera');ring(167,74,185,92,'cw','cantera');put(167,83,'pa');put(166,83,'pa');put(185,83,'pa');
+for(const x0 of [170,178])for(const z of [77,80,83,86,89]){put(x0,z,'la');put(x0+1,z,'cg');put(x0+2,z,'ho');put(x0+3,z,'wa')}
+put(183,76,'co');put(183,78,'co');put(184,80,'cm');put(184,88,'ch');put(184,90,'ch');
+rect(188,74,204,92,'cb','hornos');ring(188,74,204,92,'cw','hornos');put(188,83,'pa');
+for(const z0 of [79,88])for(let x=189;x<=203;x+=2){put(x,z0,'fu');put(x,z0+1,'ch')}
+rect(167,96,185,112,'ar','canas');for(let z=96;z<=112;z++)rect(167,z,185,z,(z-97)%3==0?'wa':'cz');
+rect(188,96,204,112,'ti','canas');for(let z=96;z<=112;z+=2)rect(188,z,204,z,'bm');
+for(let x=130;x<=200;x+=10)lamp(x,33);for(let z=10;z<=110;z+=10)lamp(166,z);for(const z of [45,60,90,105])lamp(145,z);
 
 const alt=(x,z,v)=>v%2==0?'me':'ws';
+const WOUT={muroE:(x,z)=>x==8||x==112?z:z==8||z==112?x:-1,muroI:(x,z)=>x==30||x==90?z:z==30||z==90?x:-1,
+muroG:(x,z)=>x==121||x==206?z:z==2||z==118?x:-1};
 function cell(L,x,z){
 const t=g[z][x],k=s[z][x];
 if(L=='pb')return t;
 if(L=='cim')return SOLID.includes(k)?'cb':'no';
-if(k=='muroE'){const o=x==8||x==112?z:z==8||z==112?x:-1;return o<0?'ws':alt(x,z,o)}
-if(k=='muroI'){const o=x==30||x==90?z:z==30||z==90?x:-1;return o<0?'ws':alt(x,z,o)}
+if(WOUT[k]){const o=WOUT[k](x,z);return o<0?'ws':alt(x,z,o)}
 if(k=='homenaje')return KTOP[z-35]?.[x-43]||'no';
+if(k=='torreG'){const T=TOWG.find(([a,b])=>x>=a&&x<=a+6&&z>=b&&z<=b+6);return x==T[0]||x==T[0]+6||z==T[1]||z==T[1]+6?alt(x,z,x+z):'ws'}
 if(k.startsWith('torre')){
 if(t=='mu')return 'no';
-const [cx,cz,r]=TOW.filter(p=>p[3]==k).reduce((m,p)=>Math.hypot(p[0]-x,p[1]-z)<Math.hypot(m[0]-x,m[1]-z)?p:m);
+const [cx,cz]=TOW.filter(p=>p[3]==k).reduce((m,p)=>Math.hypot(p[0]-x,p[1]-z)<Math.hypot(m[0]-x,m[1]-z)?p:m);
 const d=(x-cx)**2+(z-cz)**2;
-if(k=='torreI')return 'tp';if(k=='torreM')return d<=42.25?'tj':alt(x,z,x+z);
+if(k=='torreI')return 'tp';
 return d<=42.25?'tj':alt(x,z,x+z)}
-if(ROOF.includes(k))return 'rf';
+if(ROOF.includes(k)&&H[k])return 'rf';
 const R=RECTS.find(([kk,a,b,c,d])=>kk==k&&x>=a&&x<=c&&z>=b&&z<=d);
 if(R){const [,a,b,c,d]=R;return x==a||x==c||z==b||z==d?alt(x,z,x+z):'ws'}
 if(k=='puente')return 'pu';
 return 'no';
 }
-const area=(x,z)=>{const k=s[z][x];if(k)return Z[k];if(x>=33&&x<=87&&z>=33&&z<=87)return 'Patio interior';if(x>=11&&x<=109&&z>=11&&z<=109)return 'Patio exterior';return 'Afuera del castillo'};
+const area=(x,z)=>{const k=s[z][x];if(k)return Z[k];if(x>=121)return 'Barrio de las granjas';if(x>=33&&x<=87&&z>=33&&z<=87)return 'Patio interior';if(x>=11&&x<=109&&z>=11&&z<=109)return 'Patio exterior';return 'Afuera del castillo'};
 const DESC={cim:'Un bloque bajo el suelo. Rellena con adoquín toda la huella de murallas, torres y edificios.',
-pb:'El nivel del suelo: muros, puertas, pisos y todo lo que hay en los patios.',
-alta:'Lo de hasta arriba de cada parte: los caminos de ronda, las almenas alternadas y los techos de torres y edificios. Cada torre, capa por capa, está en la sección de abajo.'};
+pb:'El nivel del suelo: muros, puertas, muebles y todo lo que hay en los patios y las granjas.',
+alta:'Lo de hasta arriba de cada parte: los caminos de ronda, las almenas alternadas y los techos. Cada torre, capa por capa, está en la sección de abajo; las granjas por dentro se ven completas en BuildPrint.'};
 const LBL=[['Torre',9,9],['Torre',111,9],['Torre',9,111],['Torre',111,111],['Torre',60,9],['Torre',9,60],['Torre',111,60],
 ['Torre',31,31],['Torre',89,31],['Torre',31,89],['Torre',89,89],['Puerta principal',60,108.5],['Puente',60,116],['Puerta interior',60,88],
-['Torre del homenaje',60,52],['Gran salón',81,50],['Capilla',39,47],['Jardín',42,75],['Fuente',60,74],['Cocina',78.5,74],
-['Huertos',50,22],['Establos',22,47],['Herrería',20.5,72],['Cuartel',98.5,47],['Granero',99.5,72],['Pozo',97,64.5],['Mercado',32,102.5],['Campo de entrenamiento',88,102.5],['Foso',60,4]];
+['Puerta de las granjas',108.5,27],['Homenaje',60,52],['Gran salón',38.5,56],['Cocina',38.5,64.5],['Capilla',81.5,63],['Guardia',81.5,80.5],
+['Patio de armas',60,70.5],['Jardín',60,35],['Cuartel',15,53],['Establos',34,105],['Herrería',86,105],['Granero',105.5,94.5],
+['Panadería',105.5,41],['Campo de tiro',15,67],['Huerto',60,23],['Mercado',60,95],['Pozo',97,64.5],['Foso',60,4],
+['Hierro',136,4.5],['Criadero',154.5,12],['Comercio',154.5,25],['Monstruos y XP',187.5,4],['Encantar',171,7],['Mina',201,34.5],
+['Vacas',132.5,49],['Ovejas',153.5,49],['Cerdos',132.5,68],['Gallinero',153.5,68],['Cultivos',143.5,96],
+['Árboles',185.5,56],['Cantera',176,83],['Hornos',196,83],['Cañas y bambú',185.5,104],['Barrio de las granjas',164,1]];
 
 const cv=document.getElementById('cv'),wrap=document.getElementById('wrap'),ctx=cv.getContext('2d');
 let L='pb',cs=5,fit=true,M=22,hov=null;
@@ -385,32 +541,32 @@ const o={x:0,y:64,z:0};
 try{Object.assign(o,JSON.parse(localStorage.getItem('castillo-origen')||'{}'))}catch(e){}
 ['x','y','z'].forEach(a=>{const el=document.getElementById('o'+a);el.value=o[a];el.addEventListener('input',()=>{o[a]=parseInt(el.value)||0;try{localStorage.setItem('castillo-origen',JSON.stringify(o))}catch(e){}show();tLayer()})});
 
-function fitSize(){return Math.max(3,Math.floor((wrap.clientWidth-M)/N))}
+function fitSize(){return Math.max(3,Math.floor((wrap.clientWidth-M)/NX))}
 function draw(){
 M=wrap.clientWidth<500?18:22;
 if(fit)cs=fitSize();
 document.getElementById('zlbl').textContent=fit?'Plano completo':`Zoom: ${cs} px por bloque`;
-const W=M+cs*N,dpr=Math.min(window.devicePixelRatio||1,2);
-cv.width=W*dpr;cv.height=W*dpr;cv.style.width=W+'px';cv.style.height=W+'px';
-ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#0e2944';ctx.fillRect(0,0,W,W);
-for(let z=0;z<N;z++)for(let x=0;x<N;x++){
+const W=M+cs*NX,Hc=M+cs*NZ,dpr=Math.min(window.devicePixelRatio||1,2);
+cv.width=W*dpr;cv.height=Hc*dpr;cv.style.width=W+'px';cv.style.height=Hc+'px';
+ctx.setTransform(dpr,0,0,dpr,0,0);ctx.fillStyle='#0e2944';ctx.fillRect(0,0,W,Hc);
+for(let z=0;z<NZ;z++)for(let x=0;x<NX;x++){
 const t=cell(L,x,z);let c=B[t][1];
 if(!c)c=g[z][x]=='pa'?'#5d5240':g[z][x]=='wa'&&s[z][x]=='foso'?'#2c4f86':'#24493a';
 ctx.fillStyle=c;ctx.fillRect(M+x*cs,M+z*cs,cs,cs);
 if(t=='po'&&cs>=6){ctx.strokeStyle='#8a939b';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(M+x*cs+cs/2,M+z*cs);ctx.lineTo(M+x*cs+cs/2,M+z*cs+cs);ctx.stroke()}
 }
 ctx.lineWidth=1;
-for(let i=0;i<=N;i++){
+for(let i=0;i<=Math.max(NX,NZ);i++){
 const major=i%10==0;
 if(!major&&cs<7)continue;
 ctx.strokeStyle=major?'rgba(255,255,255,.35)':'rgba(0,0,0,.2)';
-ctx.beginPath();ctx.moveTo(M+i*cs+.5,M);ctx.lineTo(M+i*cs+.5,M+N*cs);ctx.stroke();
-ctx.beginPath();ctx.moveTo(M,M+i*cs+.5);ctx.lineTo(M+N*cs,M+i*cs+.5);ctx.stroke();
+if(i<=NX){ctx.beginPath();ctx.moveTo(M+i*cs+.5,M);ctx.lineTo(M+i*cs+.5,M+NZ*cs);ctx.stroke()}
+if(i<=NZ){ctx.beginPath();ctx.moveTo(M,M+i*cs+.5);ctx.lineTo(M+NX*cs,M+i*cs+.5);ctx.stroke()}
 }
 ctx.fillStyle='#a9c2dc';ctx.font='11px Inter,sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';
-for(let i=0;i<N;i+=10){ctx.fillText(i,M+i*cs+cs/2,M/2);ctx.fillText(i,M/2,M+i*cs+cs/2)}
-if(L=='pb'&&cs>=4){
-const fs=Math.max(11,Math.min(16,Math.round(cs*1.6)));
+for(let i=0;i<NX;i+=10)ctx.fillText(i,M+i*cs+cs/2,M/2);for(let i=0;i<NZ;i+=10)ctx.fillText(i,M/2,M+i*cs+cs/2);
+if(L=='pb'&&cs>=3){
+const fs=Math.max(10,Math.min(16,Math.round(cs*1.6)));
 ctx.font=`700 ${fs}px Inter,sans-serif`;ctx.lineJoin='round';
 for(const [t,x,z] of LBL){const px=M+x*cs+cs/2,pz=M+z*cs+cs/2;ctx.lineWidth=4;ctx.strokeStyle='rgba(10,25,40,.85)';ctx.strokeText(t,px,pz);ctx.fillStyle='#fff';ctx.fillText(t,px,pz)}
 }
@@ -426,7 +582,7 @@ el.append(`${area(x,z)} · plano ${x}, ${z} · en el mundo X ${o.x+x}, Y ${yy}, 
 }
 function pick(e){
 const r=cv.getBoundingClientRect(),x=Math.floor((e.clientX-r.left-M)/cs),z=Math.floor((e.clientY-r.top-M)/cs);
-const n=x>=0&&z>=0&&x<N&&z<N?[x,z]:null;
+const n=x>=0&&z>=0&&x<NX&&z<NZ?[x,z]:null;
 if(String(n)!=String(hov)){hov=n;draw();show()}
 }
 cv.addEventListener('pointermove',e=>{if(e.pointerType=='mouse')pick(e)});
@@ -442,7 +598,7 @@ document.getElementById('zout').addEventListener('click',()=>zoom(cs<=8?-2:-4));
 document.getElementById('zfit').addEventListener('click',()=>{fit=true;draw()});
 
 function mats(){
-const c={};for(let z=0;z<N;z++)for(let x=0;x<N;x++){const t=cell(L,x,z);if(t!='no'&&t!='gr')c[t]=(c[t]||0)+1}
+const c={};for(let z=0;z<NZ;z++)for(let x=0;x<NX;x++){const t=cell(L,x,z);if(t!='no'&&t!='gr')c[t]=(c[t]||0)+1}
 const ul=document.getElementById('mats');ul.innerHTML='';
 Object.entries(c).sort((a,b)=>b[1]-a[1]).forEach(([t,n])=>{
 const li=document.createElement('li'),sw=document.createElement('span'),nm=document.createElement('span'),q=document.createElement('span');
@@ -456,8 +612,8 @@ draw();show();mats();
 });
 
 function totals(){
-let sb=0,cb=0,pl=0,lg=0,ws=0,wa=0;
-for(let z=0;z<N;z++)for(let x=0;x<N;x++){
+let sb=0,cb=0,pl=0,lg=0,ws=0,wa=0,en=0;
+for(let z=0;z<NZ;z++)for(let x=0;x<NX;x++){
 const t=g[z][x],k=s[z][x];
 if(SOLID.includes(k))cb++;
 if(t=='sb')sb+=H[k]||1;
@@ -465,11 +621,12 @@ if(t=='dr'&&H[k])sb+=Math.max(0,H[k]-4);
 if(t=='lg')lg+=H[k]||4;
 if((t=='pl'||t=='st')&&H[k])pl+=FL[k]||1;
 if(t=='wa'&&k=='foso')wa++;
+if(t=='en')en+=H[k]-1;
 const a=cell('alta',x,z);if(a=='me')sb++;if(a=='ws')ws++;
 }
-let mu=0;for(let z=0;z<N;z++)for(let x=0;x<N;x++)if(g[z][x]=='mu')mu+=2;
+let mu=0;for(let z=0;z<NZ;z++)for(let x=0;x<NX;x++)if(g[z][x]=='mu')mu+=2;
 const XM=['kb','kp','pb','lz','rn','rr','cr','mb','ck','mn','tj','tp','vi'];const ex={};for(const t in TT){const c=tCount(TL[t],TT[t].half);for(const m of XM)ex[m]=(ex[m]||0)+(c[m]||0)*TT[t].n}
-const rows=[['Ladrillos de piedra',sb],['Adoquín (cimientos)',cb],['Tablones de roble oscuro',pl],['Losas de piedra',ws],['Troncos de roble oscuro',lg],['Adoquín musgoso (zócalos)',mu],
+const rows=[['Ladrillos de piedra',sb],['Adoquín (cimientos)',cb],['Tablones de roble oscuro',pl],['Losas de piedra',ws],['Troncos de roble oscuro',lg],['Adoquín musgoso (zócalos)',mu],['Calcita (entramado de los edificios)',en],
 ...XM.map(m=>[B[m][0].replace(/ \(.*\)/,'')+' (torres)',ex[m]])].filter(r=>r[1]>0);
 document.getElementById('tot').innerHTML=rows.map(([n,v])=>`<div><b>${v.toLocaleString('es-MX')}</b>${n}<br>≈ ${Math.ceil(v/64).toLocaleString('es-MX')} stacks</div>`).join('')+
 `<div><b>${(wa*3).toLocaleString('es-MX')}</b>Bloques que cavar para el foso<br>(${wa.toLocaleString('es-MX')} de superficie × 3 de hondo)</div>`;
@@ -573,9 +730,9 @@ else{if(run&&run.c)r+=Rc(cx+run.x,-(l.y+1),run.w,1,run.c,'stroke="rgba(0,0,0,.18
 return r}
 
 function elev(){
-const f='#9aa3ab',b='#5c6670',sh='<rect x="-1" y="-69" width="123" height="71" fill="rgba(11,34,56,.22)"/>';
+const f='#9aa3ab',sh='<rect x="-1" y="-69" width="209" height="71" fill="rgba(11,34,56,.22)"/>';
 let h='<defs><pattern id="gp" width="1" height="1" patternUnits="userSpaceOnUse"><path d="M1 0H0V1" fill="none" stroke="rgba(255,255,255,.07)" stroke-width=".05"/></pattern></defs>';
-h+='<rect x="-1" y="-69" width="123" height="71" fill="url(#gp)"/>';
+h+='<rect x="-1" y="-69" width="209" height="71" fill="url(#gp)"/>';
 const R=(x,y,w,hh,c)=>`<rect x="${x}" y="${y}" width="${w}" height="${hh}" fill="${c}" stroke="rgba(0,0,0,.25)" stroke-width=".06"/>`;
 const crn=(a,w,top,c)=>{let r='';for(let x=a;x<a+w;x+=2)r+=R(x,top-1,1,(x-a)%6==0?2:1,c);return r};
 const part=(x,w,hh,c)=>R(x,-hh,w,hh,c)+crn(x,w,-hh,c);
@@ -594,10 +751,13 @@ for(const x of [52,67.6])h+=R(x,-14,1.4,5,'#c8352b');
 h+=R(58,-6,5,6,'#1d2125');for(let x=58.5;x<63;x++)h+=`<line x1="${x}" y1="-6" x2="${x}" y2="0" stroke="#8a939b" stroke-width=".15"/>`;
 for(const y of [-2,-4])h+=`<line x1="58" y1="${y}" x2="63" y2="${y}" stroke="#8a939b" stroke-width=".15"/>`;
 h+=towerSVG('torreE',9)+towerSVG('torreE',111);
-h+=R(-1,0,123,2,'#2f6b3f')+R(2,0,117,1.2,'#3f7be0')+R(58,-.3,5,.7,'#7a5634');
+// barrio de las granjas: muralla baja con torres de vigilancia cuadradas
+h+=part(121,86,9,f);for(const x of [121,200])h+=R(x,-14,7,14,'#aeb6bd')+crn(x,7,-14,'#aeb6bd')+R(x+3,-17,.4,3,'#6b4a2e')+R(x+3.4,-17,1.4,1,'#c8352b');
+for(const x of [131,151,171,191])h+=R(x,-6,1.4,4,'#c8352b');
+h+=R(-1,0,209,2,'#2f6b3f')+R(2,0,117,1.2,'#3f7be0')+R(58,-.3,5,.7,'#7a5634');
 const T=(x,y,t)=>`<text x="${x}" y="${y}" text-anchor="middle" font-size="2" font-family="Inter,sans-serif" font-weight="700" fill="#fff" stroke="rgba(10,25,40,.8)" stroke-width=".5" paint-order="stroke">${t}</text>`;
 h+=T(9,-tTop('torreE')-1.5,'Torre de esquina')+T(111,-tTop('torreE')-1.5,'Torre de esquina')+T(30,-4,'Muralla exterior')+T(90,-4,'Muralla exterior')+T(60.5,-10.5,'Puerta principal')
-+T(31,-tTop('torreI')-1.2,'Torre interior')+T(89,-tTop('torreI')-1.2,'Torre interior')+T(60.5,-tTop('homenaje')-1.5,'Torre del homenaje')+T(60.5,-.1,'Puente');
++T(164,-11,'Barrio de las granjas')+T(164,-3,'Muralla del barrio')+T(124.5,-18.5,'Vigía')+T(203.5,-18.5,'Vigía')+T(31,-tTop('torreI')-1.2,'Torre interior')+T(89,-tTop('torreI')-1.2,'Torre interior')+T(60.5,-tTop('homenaje')-1.5,'Torre del homenaje')+T(60.5,-.1,'Puente');
 document.getElementById('el').innerHTML=h;
 }
 
