@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.16.1"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.16.2"
 MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -19,7 +19,9 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
         "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
         "modernfix-mvus", "rrls", "alternate-current",
         "custom-player-models", "minecraftcapes", "wavey-capes",
-        "buildprint"]
+        "buildprint", "distanthorizons"]
+# Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
+SERVER_ONLY = {"distanthorizons"}
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # Sin Weskerson's 3D Items (tools-and-utils): sus shaders rompen la carga de paquetes en NeoForge 26.3.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
@@ -53,6 +55,8 @@ def add(pid, via=None, pack=False):
         client, server = True, False
     else:
         client, server = proj["client_side"] != "unsupported", proj["server_side"] != "unsupported"
+        if proj["slug"] in SERVER_ONLY:
+            client, server = False, True
     entries.append({"slug": proj["slug"], "title": proj["title"], "project_id": proj["id"], "version_id": v["id"],
                     "folder": "resourcepacks" if pack else "mods", "filename": f["filename"], "url": f["url"],
                     "hashes": f["hashes"], "size": f["size"], "client": client, "server": server})
