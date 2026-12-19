@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.17.1"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.17.2"
 MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -19,7 +19,7 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
         "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
         "modernfix-mvus", "rrls", "alternate-current", "particle-core",
         "custom-player-models", "minecraftcapes", "wavey-capes",
-        "buildprint"]
+        "buildprint", "freecam"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = set()  # Distant Horizons se quitó en 1.17.1: el server usa view-distance=32
 # Paquetes de recursos (solo cliente), activos de fábrica.

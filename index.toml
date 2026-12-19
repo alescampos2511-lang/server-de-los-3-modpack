@@ -91,6 +91,11 @@ hash = "ecd9e70faca5584f8cb488905c333f9eeef03193674f03692a7bb32f1283fcdc"
 metafile = true
 
 [[files]]
+file = "mods/freecam.pw.toml"
+hash = "c112929b85aa66cfa8118926f12fe8715c0001e4e9b82ba6ddeda96a70076238"
+metafile = true
+
+[[files]]
 file = "mods/furnitury.pw.toml"
 hash = "115d6d4f5653af92efe3ac883848eb38a50442f93b95be3f4c6707a61c3bdeba"
 metafile = true

@@ -1,0 +1,13 @@
+name = "Freecam"
+filename = "freecam-neoforge-1.6.1+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/XeEZ3fK2/versions/uAkans6t/freecam-neoforge-1.6.1%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "4c27d8fae6a87029fdad8ca12639a5fedbeddf1f3d606211ee84cd921e2dee9c13f0b5c5a32890ca83af4898619494e3b600ace1151d5523ebfa93be5a341219"
+
+[update]
+[update.modrinth]
+mod-id = "XeEZ3fK2"
+version = "uAkans6t"
