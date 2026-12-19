@@ -251,6 +251,11 @@ hash = "e601fe5b6243bf7b857aaf4bd8be7b41968d903dd8d880221869738ccccc8d86"
 metafile = true
 
 [[files]]
+file = "mods/particle-core.pw.toml"
+hash = "11c816cefa381a59ca875c8be5a4b4093e53321913a602da53e14412a59dd7f3"
+metafile = true
+
+[[files]]
 file = "mods/packet-fixer.pw.toml"
 hash = "e790257d8302072cb5e2bccb9d4e5d6f7dead33b071dedc5435581ea6c7a1dd7"
 metafile = true

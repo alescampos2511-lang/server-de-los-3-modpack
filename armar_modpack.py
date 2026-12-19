@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.16.2"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.16.3"
 MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -17,7 +17,7 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
         "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "gravestone-mod", "sophisticated-storage", "inventory-essentials",
         "macaws-doors", "macaws-windows", "macaws-bridges", "macaws-roofs", "macaws-furniture", "macaws-fences-and-walls", "macaws-paths-and-pavings", "macaws-trapdoors", "macaws-lights-and-lamps", "macaws-stairs", "rechiseled", "connected-glass",
         "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
-        "modernfix-mvus", "rrls", "alternate-current",
+        "modernfix-mvus", "rrls", "alternate-current", "particle-core",
         "custom-player-models", "minecraftcapes", "wavey-capes",
         "buildprint", "distanthorizons"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
