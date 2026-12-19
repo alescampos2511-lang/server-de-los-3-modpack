@@ -66,11 +66,6 @@ hash = "928f3d385ad80e491230fd64309501b7b381eff631569185d999d27f14242f85"
 metafile = true
 
 [[files]]
-file = "mods/distanthorizons.pw.toml"
-hash = "f26e9acbbc4bdef19dbd340f922a16b044287574ad9200fefc0da831b1b43659"
-metafile = true
-
-[[files]]
 file = "mods/dynamic-fps.pw.toml"
 hash = "319f2a4be8af9f7500457fbe40c800d88393203d2ccc2af48f7f32fa40a4fb95"
 metafile = true
