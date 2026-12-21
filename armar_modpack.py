@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.1"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.2"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -15,16 +15,15 @@ MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "e
         "moonrise-opt", "clumps", "packet-fixer", "dynamic-fps", "moreculling", "badoptimizations",
         "sodium-extra", "reeses-sodium-options", "iris", "sodium-shadowy-path-blocks", "lambdynamiclights",
         "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "inventory-essentials",
-        # Sin versión Fabric 26.3: Sophisticated Storage, Furnitury, GraveStone y AI Improvements.
-        "compact-storage",  # en vez de Sophisticated Storage: cofres y barriles que se mejoran en su lugar
+        # Sin versión Fabric 26.3: Sophisticated Storage (se usan cofres normales), Furnitury, GraveStone y AI Improvements.
         "universal-graves",  # en vez de GraveStone
         "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
         "modernfix-mvus", "rrls", "alternate-current", "particle-core",
         "minecraftcapes", "wavey-capes",
-        "litematica",  # en vez de BuildPrint; lee schematics/castillo.schem
+        "litematica", "litematica-printer",  # en vez de BuildPrint; leen schematics/castillo.schem
         "freecam"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
-SERVER_ONLY: set[str] = set()  # Distant Horizons se quitó en 1.17.1: el server usa view-distance=32
+SERVER_ONLY: set[str] = {"polymer"}  # Polymer es la librería de Universal Graves: en el cliente sobra
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
 RESOURCEPACKS = ["armored-legacy", "visual-armor-trims", "better-lanterns",

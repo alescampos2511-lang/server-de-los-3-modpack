@@ -41,11 +41,6 @@ hash = "1b69e71b40598ff67a1c2afc5da4ebd02b0caec29a062fa1911b40ae3d868224"
 metafile = true
 
 [[files]]
-file = "mods/compact-storage.pw.toml"
-hash = "63b1a701f8653c84439d75cae3ee7112462ed70ab458d7c458a2ff245556f93f"
-metafile = true
-
-[[files]]
 file = "mods/controlling.pw.toml"
 hash = "2fa46b8df6c6de59e8d793d1f3fe6de20f590ad8711b826a2a981680bc9aceb3"
 metafile = true
@@ -151,6 +146,11 @@ hash = "df4b183731ae02be4c0dcd3f8513963244924d4550b8dba18a0ea9113382f214"
 metafile = true
 
 [[files]]
+file = "mods/litematica-printer.pw.toml"
+hash = "501704fe727c61edeeff16513a747060cd68f1904b316595d3fdb34d90fa3bef"
+metafile = true
+
+[[files]]
 file = "mods/litematica.pw.toml"
 hash = "67a212c5c7b988744e1b107e037953e945f9629c90183bcaf0b32f0e1122bf2f"
 metafile = true
@@ -212,7 +212,7 @@ metafile = true
 
 [[files]]
 file = "mods/polymer.pw.toml"
-hash = "f0207aa5d2c72055611c642b78a917e4a274ca73c20cfc4d8722cffcd5395be4"
+hash = "3d332588c1ef0c4ae460d815dee42526f1ebe3d4f7a6fa01b5f3012f3442efd7"
 metafile = true
 
 [[files]]
