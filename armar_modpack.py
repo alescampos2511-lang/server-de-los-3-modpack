@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.2"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.3"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -21,7 +21,7 @@ MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "e
         "modernfix-mvus", "rrls", "alternate-current", "particle-core",
         "minecraftcapes", "wavey-capes",
         "litematica", "litematica-printer",  # en vez de BuildPrint; leen schematics/castillo.schem
-        "freecam"]
+        "freecam", "modmenu"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = {"polymer"}  # Polymer es la librería de Universal Graves: en el cliente sobra
 # Paquetes de recursos (solo cliente), activos de fábrica.

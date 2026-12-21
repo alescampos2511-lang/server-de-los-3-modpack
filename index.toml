@@ -181,6 +181,11 @@ hash = "f68c04f2c9e9b86df2d9179e2a394b6e3974cf666aec7daa533c352f725c7042"
 metafile = true
 
 [[files]]
+file = "mods/modmenu.pw.toml"
+hash = "96af9f932b4186b74202536db0b44e96f77acf71f328a453bb1d6e7cea1c21b4"
+metafile = true
+
+[[files]]
 file = "mods/moonrise-opt.pw.toml"
 hash = "5706e2e988dfd1431f43e94f9bb1cd392c07388997412fd14915fd9330a64c26"
 metafile = true
@@ -208,6 +213,11 @@ metafile = true
 [[files]]
 file = "mods/particle-core.pw.toml"
 hash = "71caedb7cbca7125255b94204d502a5da3d026c19dc687d68a4475c189f3f434"
+metafile = true
+
+[[files]]
+file = "mods/placeholder-api.pw.toml"
+hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
 metafile = true
 
 [[files]]
