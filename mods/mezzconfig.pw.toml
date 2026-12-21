@@ -1,13 +1,13 @@
 name = "MezzConfig"
-filename = "mezz_config-26.3-neoforge-0.7.4-standalone.jar"
+filename = "mezz_config-26.3-fabric-0.7.6.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/dV0Czkva/mezz_config-26.3-neoforge-0.7.4-standalone.jar"
+url = "https://cdn.modrinth.com/data/7tEfOcA7/versions/MzGKWwYI/mezz_config-26.3-fabric-0.7.6.jar"
 hash-format = "sha512"
-hash = "71b81bc7e2ea137c2b1c43c565746e2c74e5b7d7b8431efbfacf20d4b8a1a8ec00c7d2c6b3224e41fbb298c60b300b8b55b41885e9eb72c85a6d0b3b7fe7b871"
+hash = "24031025961572a03548f41ad7a0e1b48bb170d9f1b4a90e83876ebee2f5d737c5b7c8f31a5057e3904132d19203ab3c8358455f8e10514088cd816ca9be8e2e"
 
 [update]
 [update.modrinth]
 mod-id = "7tEfOcA7"
-version = "dV0Czkva"
+version = "MzGKWwYI"

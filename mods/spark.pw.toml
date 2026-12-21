@@ -1,13 +1,13 @@
 name = "spark"
-filename = "spark-1.10.199-neoforge.jar"
+filename = "spark-1.10.199-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/l6YH9Als/versions/u4Ha0T7H/spark-1.10.199-neoforge.jar"
+url = "https://cdn.modrinth.com/data/l6YH9Als/versions/9no1HuPN/spark-1.10.199-fabric.jar"
 hash-format = "sha512"
-hash = "05b1ee9d31b03bf78e6790d1a5e36f3e26b5dbdc5d8816d6f6d8e2d2b9f18d96971ed024ce6016291932488084ce9aec1f0b9d0ae9f30a27d2d49643f8da653c"
+hash = "fbef8982187aa4d94f1a06a80839f4ce6ee0a332bfe19caa78ccc4131e775f8b1ce94364eacec01e0f4106ba1043bbc5879a37f75e7da89a9d63ee16b87572bc"
 
 [update]
 [update.modrinth]
 mod-id = "l6YH9Als"
-version = "u4Ha0T7H"
+version = "9no1HuPN"

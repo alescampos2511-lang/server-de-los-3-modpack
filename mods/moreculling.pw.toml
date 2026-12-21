@@ -1,13 +1,13 @@
 name = "More Culling"
-filename = "moreculling-neoforge-26.3-1.9.2.jar"
+filename = "moreculling-fabric-26.3-1.9.2.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/51shyZVL/versions/CrZ3fy5A/moreculling-neoforge-26.3-1.9.2.jar"
+url = "https://cdn.modrinth.com/data/51shyZVL/versions/loquqFkT/moreculling-fabric-26.3-1.9.2.jar"
 hash-format = "sha512"
-hash = "15524f7abbbf5e5a7bb1dcb56ed51b4e45991cbbe33186fa63d76275ecefd1e62ad4d19f8fd256fd1e6b9425bf264ea74a1992e45640e4caa6569fa6e3fd1f00"
+hash = "af1671ac30eee64bed3ef5eb874e71944ad6c41a084119d8416954bfedd969cfc2a10ae5760054e2f99ff3ad0fd57751f5248b046a20c3d71e49c7edcc03ca8a"
 
 [update]
 [update.modrinth]
 mod-id = "51shyZVL"
-version = "CrZ3fy5A"
+version = "loquqFkT"

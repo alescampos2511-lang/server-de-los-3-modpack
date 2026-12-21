@@ -1,13 +1,13 @@
 name = "ModernFix-mVUS"
-filename = "modernfix-neoforge-5.27.23+mc26.3.jar"
+filename = "modernfix-5.27.21-build.2.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/EN1XVG4V/modernfix-neoforge-5.27.23%2Bmc26.3.jar"
+url = "https://cdn.modrinth.com/data/TjSm1wrD/versions/SNAb2xVu/modernfix-5.27.21-build.2.jar"
 hash-format = "sha512"
-hash = "182083934dca68ca9f4b4ffafb994cf573a429293b590bc5106b1e16fce910e61318a4dc2f888fb1fe2930dd7002336d7530566713e0ead79db1d4abd1a51daa"
+hash = "d2d2513014bf923e659424e79dceda83c34d1a5e0e113c19d6e40e614a0e62ea390b81c30d849d4fa56c892f85aa630674cf2f9ac4754193ce4d10c5e53bcc95"
 
 [update]
 [update.modrinth]
 mod-id = "TjSm1wrD"
-version = "EN1XVG4V"
+version = "SNAb2xVu"

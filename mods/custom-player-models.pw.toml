@@ -1,13 +1,13 @@
 name = "Customizable Player Models"
-filename = "CustomPlayerModels-26.3-0.6.28a.jar"
+filename = "CustomPlayerModels-Fabric-26.3-0.6.28a.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/h1E7sQNL/versions/HGI6FzDH/CustomPlayerModels-26.3-0.6.28a.jar"
+url = "https://cdn.modrinth.com/data/h1E7sQNL/versions/FpVAliIY/CustomPlayerModels-Fabric-26.3-0.6.28a.jar"
 hash-format = "sha512"
-hash = "53dc3177b9cde7193e8be74c24813e6b3f99f804553bedd4d50eb287437fafdc5895ffb2e3cfd55a5ef6be52b2298baa277c8d4298d3734c9e44dd32e7b3ec2a"
+hash = "5472ba68df1c7948c0e902a8a73521b1c19e581b233c6de939e4a1e932159225926ef0c94e68367fcf165a15ee2bd9cb9d3f3a970588c741c9d0de4dda73a763"
 
 [update]
 [update.modrinth]
 mod-id = "h1E7sQNL"
-version = "HGI6FzDH"
+version = "FpVAliIY"

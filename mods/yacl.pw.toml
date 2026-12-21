@@ -1,13 +1,13 @@
 name = "YetAnotherConfigLib (YACL)"
-filename = "yet_another_config_lib_v3-3.9.12+26.3-neoforge.jar"
-side = "client"
+filename = "yet_another_config_lib_v3-3.9.12+26.3-fabric.jar"
+side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/hdsUg9iF/yet_another_config_lib_v3-3.9.12%2B26.3-neoforge.jar"
+url = "https://cdn.modrinth.com/data/1eAoo2KR/versions/GAdyZJj9/yet_another_config_lib_v3-3.9.12%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "60195ea65fa5bb51de89513036c998461b65cc0a3274f738a1d2e65b3cfc28f7aca7d016116b7493559b56197f8e6d625abf8905aa24ef8f18c5de57dc0f8a95"
+hash = "1972859c87846bccbb40cd5c13ca82ffd4542d403b22cac49c073ce8dceebbf7e0b100cb2531170fa1c00b887d0559603bc253321e80e54488a40772bb2eef2d"
 
 [update]
 [update.modrinth]
 mod-id = "1eAoo2KR"
-version = "hdsUg9iF"
+version = "GAdyZJj9"

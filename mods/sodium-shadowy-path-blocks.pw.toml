@@ -1,13 +1,13 @@
 name = "Sodium Shadowy Path Blocks (SSPB)"
-filename = "sodium-shadowy-path-blocks-neoforge-8.1.0.jar"
+filename = "sodium-shadowy-path-blocks-fabric-8.1.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/EIa1eiMm/versions/bWAxPF5J/sodium-shadowy-path-blocks-neoforge-8.1.0.jar"
+url = "https://cdn.modrinth.com/data/EIa1eiMm/versions/EQRZPfUE/sodium-shadowy-path-blocks-fabric-8.1.0.jar"
 hash-format = "sha512"
-hash = "9ffc0e95e1f87be2cc2f8fb8ec3d61ad8ef06c65b81680bb7938ff117c6fd86bcdbc4099a52c43364aba945fdf0648cf15f0101cfe046fa2e7c2799a7146b67b"
+hash = "7dee505670df2564f42cb14147c8b0d0ac90c7a8858ef6a4caa73a1cd5557fe452050c558e87b1e5b854b6ce0fabde67bc9853abd1bd07fcfc3048dca00cab2b"
 
 [update]
 [update.modrinth]
 mod-id = "EIa1eiMm"
-version = "bWAxPF5J"
+version = "EQRZPfUE"

@@ -1,0 +1,13 @@
+name = "CompactStorage"
+filename = "compact_storage-fabric-26.3.19.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/CNYyGWn5/versions/46PIQZIG/compact_storage-fabric-26.3.19.jar"
+hash-format = "sha512"
+hash = "17bc569b8d7282e3a707a7339b5e27acbc10e0eb8d127391d951e16f0a7568cd961debe1c1f79d1e26992072dafdaf2c825d56cdc18e43ca001c8e6767572925"
+
+[update]
+[update.modrinth]
+mod-id = "CNYyGWn5"
+version = "46PIQZIG"

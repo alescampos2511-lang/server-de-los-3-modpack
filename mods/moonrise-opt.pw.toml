@@ -1,13 +1,13 @@
 name = "Moonrise"
-filename = "Moonrise-NeoForge-1.2.3+67ddf0d.jar"
+filename = "Moonrise-Fabric-1.2.3+67ddf0d.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KOHu7RCS/versions/og5kZm31/Moonrise-NeoForge-1.2.3%2B67ddf0d.jar"
+url = "https://cdn.modrinth.com/data/KOHu7RCS/versions/uMWzffdw/Moonrise-Fabric-1.2.3%2B67ddf0d.jar"
 hash-format = "sha512"
-hash = "dffdb81c81bb5613c374d6188245c56c24814a0ed62411dc65eb8f6e63c3e55c62e916d5a512e9a5109bf09e578bfeccf245f1e9cff6077f6745563a7dec4540"
+hash = "7008e25adc0a0f2a573c993060a2b8c769721deed829131557d237345d84468fb8a5f1804d9bc44d416d8d619305da704e5a10eb50e766cb4a26e6119d11254a"
 
 [update]
 [update.modrinth]
 mod-id = "KOHu7RCS"
-version = "og5kZm31"
+version = "uMWzffdw"

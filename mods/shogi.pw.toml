@@ -1,13 +1,13 @@
 name = "Shogi"
-filename = "shogi-neoforge-26.3-26.3.0.3.jar"
+filename = "shogi-fabric-26.3-26.3.0.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/bi4iCmsw/versions/wFw6qDQV/shogi-neoforge-26.3-26.3.0.3.jar"
+url = "https://cdn.modrinth.com/data/bi4iCmsw/versions/9gkJoFhj/shogi-fabric-26.3-26.3.0.3.jar"
 hash-format = "sha512"
-hash = "51e57e3f262ad3e055245486a8ea3376db42eee93024492f38554fafae6e75c966df05442ddf96369bff6c8d11415258e2bac8c7b747bb4de40885dfa8e7c05d"
+hash = "f050b6360b188a82ca7e3fbb0d00eff4c02b9b39bc991fbddcf4a3588f594887d15f6421e50d5a7452a53ec35d44ec9b325d7826f77393af9543fe3383cb142d"
 
 [update]
 [update.modrinth]
 mod-id = "bi4iCmsw"
-version = "wFw6qDQV"
+version = "9gkJoFhj"

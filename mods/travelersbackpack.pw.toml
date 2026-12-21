@@ -1,13 +1,13 @@
 name = "Traveler's Backpack"
-filename = "travelersbackpack-neoforge-26.3-11.4.8.jar"
+filename = "travelersbackpack-fabric-26.3-11.4.8.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/rlloIFEV/versions/HweAk11P/travelersbackpack-neoforge-26.3-11.4.8.jar"
+url = "https://cdn.modrinth.com/data/rlloIFEV/versions/3Paj7hsT/travelersbackpack-fabric-26.3-11.4.8.jar"
 hash-format = "sha512"
-hash = "dc5385fb9384f611b6cfe081a1b50333e9c82f0f7a5debd68ae3c4a684b3c7d2e174f3b950ea8e8bb63356296abfdb241e265e1031474f49e7ebaaae7ea4c115"
+hash = "ae929114fd5afead697dd8cf5a8438bbfe4740a0bc49c1e8021ed6cc1795f1579e310a4a718e709813f1f88c3a497ed8199fd44497fd0e08ff8e1a815cfbbf18"
 
 [update]
 [update.modrinth]
 mod-id = "rlloIFEV"
-version = "HweAk11P"
+version = "3Paj7hsT"

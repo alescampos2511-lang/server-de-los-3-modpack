@@ -1,13 +1,13 @@
 name = "BuildPrint - Schematics & Printer (Litematica Alternative)"
-filename = "buildprint-neoforge-0.3.0+26.3.jar"
+filename = "buildprint-fabric-0.4.1+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/pa8th8fX/versions/dCni3QNm/buildprint-neoforge-0.3.0%2B26.3.jar"
+url = "https://cdn.modrinth.com/data/pa8th8fX/versions/XqZ6cSEW/buildprint-fabric-0.4.1%2B26.3.jar"
 hash-format = "sha512"
-hash = "c00706e36ec315460019c4eb33e6df4ae560c74ac771cdce77cc3dc9be7d65351c8745bf9559b039eb53afc37d0af07735bcd0a73cbc4b969d344dadc95b2b60"
+hash = "3e58626a8116a2b32f4c51992d8d07f9b83de03bad164a090c5b501e22610fdfedf650d226b16ee522a2c47335ff5202a94fd1db73ff887022ca617bbfdf0e89"
 
 [update]
 [update.modrinth]
 mod-id = "pa8th8fX"
-version = "dCni3QNm"
+version = "XqZ6cSEW"

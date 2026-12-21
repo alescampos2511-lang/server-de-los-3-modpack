@@ -1,13 +1,13 @@
 name = "Fusion (Connected Textures)"
-filename = "fusion-1.3.17-neoforge-mc26.3.jar"
+filename = "fusion-1.3.18-fabric-mc26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/p19vrgc2/versions/fcAKqulp/fusion-1.3.17-neoforge-mc26.3.jar"
+url = "https://cdn.modrinth.com/data/p19vrgc2/versions/VGQ8wlD3/fusion-1.3.18-fabric-mc26.3.jar"
 hash-format = "sha512"
-hash = "953360920a2368ef36adf202df124976d45ed25e1423b82144e6b1728079cad7edca54511ede47ab371a2347be40f3632c4d6a94f0e8d5d473a1d043fea7e403"
+hash = "f7ee35089eea438c812e19cb0050ff0f42c7784c755dcaef73e069e5013462304faa9e97fa6d226130137106208721ebb24d021c2e1394ae71a6d274db923a05"
 
 [update]
 [update.modrinth]
 mod-id = "p19vrgc2"
-version = "fcAKqulp"
+version = "VGQ8wlD3"

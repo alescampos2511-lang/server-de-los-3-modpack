@@ -1,0 +1,13 @@
+name = "Polymer"
+filename = "polymer-bundled-0.18.8+26.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xGdtZczs/versions/frFCXC9H/polymer-bundled-0.18.8%2B26.3.jar"
+hash-format = "sha512"
+hash = "fed494ffecb1b4598699a2d0e2f0ef471f6e3421f249965b8996dcc72e4ea73d7644173adf7f80c1c6ff052ea5c7e417fd839cb4d7efc2d6352911a151d4fa9c"
+
+[update]
+[update.modrinth]
+mod-id = "xGdtZczs"
+version = "frFCXC9H"

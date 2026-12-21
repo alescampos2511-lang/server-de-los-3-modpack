@@ -1,13 +1,13 @@
 name = "MinecraftCapes"
-filename = "MinecraftCapes NeoForge 26.3-1.1.0.jar"
+filename = "MinecraftCapes Fabric 26.3-1.1.0.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/9gNVPfzw/versions/EiwoEWr3/MinecraftCapes%20NeoForge%2026.3-1.1.0.jar"
+url = "https://cdn.modrinth.com/data/9gNVPfzw/versions/M2GDVNFR/MinecraftCapes%20Fabric%2026.3-1.1.0.jar"
 hash-format = "sha512"
-hash = "1009ed0413c1c06fa3188a1cb481cd0a06362a5ba72e1cc6cb6ee60d76e11cec4c1f7d340e169ba72e5b10c2d25914b207e876865aecc8f517a76bc911d6e7af"
+hash = "26670d7dc789cb164bae8166a186097a2561062facd5d4d14eed05f744fbbe05b0a4471bb9ca757d94f5dae121d6093a9169d2b984c65e4a836cc884e354235f"
 
 [update]
 [update.modrinth]
 mod-id = "9gNVPfzw"
-version = "EiwoEWr3"
+version = "M2GDVNFR"

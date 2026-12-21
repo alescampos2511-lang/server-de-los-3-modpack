@@ -1,4 +1,4 @@
-"""Arma el modpack "Server de los 3" (Minecraft 26.3 + NeoForge) desde Modrinth, resolviendo dependencias.
+"""Arma el modpack "Server de los 3" (Minecraft 26.3 + Fabric) desde Modrinth, resolviendo dependencias.
 
 Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 - <salida.mrpack>: archivo para importar a mano en Prism o la app de Modrinth.
@@ -6,16 +6,18 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "1.17.2"
-MC, LOADER, NEOFORGE = "26.3", "neoforge", "26.3.0.119"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.0"
+MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
-MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
+MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
         "travelersbackpack", "xaeros-minimap", "xaeros-world-map", "jei", "jade",
         "appleskin", "waystones", "simple-voice-chat",
-        "moonrise-opt", "clumps", "ai-improvements", "packet-fixer", "dynamic-fps", "moreculling", "badoptimizations",
+        "moonrise-opt", "clumps", "packet-fixer", "dynamic-fps", "moreculling", "badoptimizations",
         "sodium-extra", "reeses-sodium-options", "iris", "sodium-shadowy-path-blocks", "lambdynamiclights",
-        "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "gravestone-mod", "sophisticated-storage", "inventory-essentials",
-        "furnitury",  # en vez de Macaw's, Rechiseled y Connected Glass: ~7,700 bloques que llenaban la RAM
+        "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "inventory-essentials",
+        # Sin versión Fabric 26.3: Sophisticated Storage, Furnitury, GraveStone y AI Improvements.
+        "compact-storage",  # en vez de Sophisticated Storage: cofres y barriles que se mejoran en su lugar
+        "universal-graves",  # en vez de GraveStone
         "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
         "modernfix-mvus", "rrls", "alternate-current", "particle-core",
         "custom-player-models", "minecraftcapes", "wavey-capes",
@@ -23,12 +25,12 @@ MODS = ["lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling",
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = set()  # Distant Horizons se quitó en 1.17.1: el server usa view-distance=32
 # Paquetes de recursos (solo cliente), activos de fábrica.
-# Sin Weskerson's 3D Items (tools-and-utils): sus shaders rompen la carga de paquetes en NeoForge 26.3.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
 RESOURCEPACKS = ["armored-legacy", "visual-armor-trims", "better-lanterns",
                  "remodeled-doors", "rays-3d-ladders", "rays-3d-rails", "better-leaves", "fancy-crops",
                  "os-colorful-grasses", "fresh-flower-pots", "mt-ct-d", "vanilla-exp"]
-FABRIC_API = "P7dR8mSH"  # los jars multiloader la declaran, pero en NeoForge no hace falta
+# Dependencias de otro loader que algunos jars multiloader declaran de más (Zoomify pide Kotlin for Forge).
+IGNORED_DEPS = {"kotlin-lang-forge"}
 UA = {"User-Agent": "mrpack-builder/1.0"}
 
 
@@ -43,7 +45,7 @@ entries, seen, report = [], set(), []
 
 def add(pid, via=None, pack=False):
     proj = get(f"/project/{pid}")
-    if proj["id"] in seen:
+    if proj["id"] in seen or proj["slug"] in IGNORED_DEPS:
         return
     seen.add(proj["id"])
     vers = get(f"/project/{proj['id']}/version", loaders=["minecraft"] if pack else [LOADER], game_versions=[MC])
@@ -64,7 +66,7 @@ def add(pid, via=None, pack=False):
                   f"cliente={'sí' if client else 'no'} servidor={'sí' if server else 'no'}"
                   + (f"  (requerido por {via})" if via else ""))
     for d in v["dependencies"]:
-        if d["dependency_type"] == "required" and d.get("project_id") and d["project_id"] != FABRIC_API:
+        if d["dependency_type"] == "required" and d.get("project_id"):
             add(d["project_id"], proj["title"])
 
 
@@ -85,8 +87,8 @@ def write_mrpack(out):
                       "server": "required" if e["server"] else "unsupported"},
               "downloads": [e["url"]], "fileSize": e["size"]} for e in entries]
     index = {"formatVersion": 1, "game": "minecraft", "versionId": VERSION, "name": NAME,
-             "summary": f"Minecraft {MC} NeoForge: optimización, mochilas, mapas y calidad de vida",
-             "files": files, "dependencies": {"minecraft": MC, "neoforge": NEOFORGE}}
+             "summary": f"Minecraft {MC} Fabric: optimización, mochilas, mapas y calidad de vida",
+             "files": files, "dependencies": {"minecraft": MC, "fabric-loader": FABRIC_LOADER}}
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, indent=2))
         z.writestr("overrides/options.txt", options_txt())
@@ -135,7 +137,7 @@ def write_packwiz(folder):
         fh.write(f"name = {toml_str(NAME)}\nauthor = {toml_str(AUTHOR)}\nversion = \"{VERSION}\"\n"
                  f"pack-format = \"packwiz:1.1.0\"\n\n[index]\nfile = \"index.toml\"\nhash-format = \"sha256\"\n"
                  f"hash = \"{hashlib.sha256(index_bytes).hexdigest()}\"\n\n"
-                 f"[versions]\nminecraft = \"{MC}\"\nneoforge = \"{NEOFORGE}\"\n")
+                 f"[versions]\nminecraft = \"{MC}\"\nfabric = \"{FABRIC_LOADER}\"\n")
 
 
 for m in MODS:
