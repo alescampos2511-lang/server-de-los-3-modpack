@@ -26,11 +26,6 @@ hash = "46be4d885638873ee0ffe3aba8f661fababa4a0ee1ce0ac56d896ecac31c5338"
 metafile = true
 
 [[files]]
-file = "mods/buildprint.pw.toml"
-hash = "24ea2714afaaf9f88987d7bec78b69d35191bbc29383e0599edd07495d1e4ff2"
-metafile = true
-
-[[files]]
 file = "mods/chunky.pw.toml"
 hash = "ee128c3feb71d5b44cee3d5ad6b833cb8a537d17320ad5b734cb8bfd1a503552"
 metafile = true
@@ -58,11 +53,6 @@ metafile = true
 [[files]]
 file = "mods/creativecore.pw.toml"
 hash = "e1d2c5cd8021b81b16ec7d09302ad6ee7420bfecae68d39bc1ba035aebb3ed35"
-metafile = true
-
-[[files]]
-file = "mods/custom-player-models.pw.toml"
-hash = "473aab19fb9335254f73068b6caa320d570974aa344071cf8062a586453b4aaa"
 metafile = true
 
 [[files]]
@@ -161,8 +151,18 @@ hash = "df4b183731ae02be4c0dcd3f8513963244924d4550b8dba18a0ea9113382f214"
 metafile = true
 
 [[files]]
+file = "mods/litematica.pw.toml"
+hash = "67a212c5c7b988744e1b107e037953e945f9629c90183bcaf0b32f0e1122bf2f"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "e261f22c7f691acd2d361877e7142f71060d14f3d4cac4110940137c20ce997a"
+metafile = true
+
+[[files]]
+file = "mods/malilib.pw.toml"
+hash = "4bc1401ec00b426192f914b07ffacef5ea6c466da7c9a8520aa9820cc5a517db"
 metafile = true
 
 [[files]]

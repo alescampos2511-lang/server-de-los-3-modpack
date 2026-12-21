@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.0"
+NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.1"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -20,8 +20,9 @@ MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "e
         "universal-graves",  # en vez de GraveStone
         "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
         "modernfix-mvus", "rrls", "alternate-current", "particle-core",
-        "custom-player-models", "minecraftcapes", "wavey-capes",
-        "buildprint", "freecam"]
+        "minecraftcapes", "wavey-capes",
+        "litematica",  # en vez de BuildPrint; lee schematics/castillo.schem
+        "freecam"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = set()  # Distant Horizons se quitó en 1.17.1: el server usa view-distance=32
 # Paquetes de recursos (solo cliente), activos de fábrica.
@@ -119,7 +120,7 @@ def write_packwiz(folder):
             f"[update]\n[update.modrinth]\nmod-id = \"{e['project_id']}\"\nversion = \"{e['version_id']}\"\n",
             metafile=True)
     put("options.txt", options_txt(), preserve=True)  # solo la primera vez; no pisa los ajustes de cada quien
-    # Planos para BuildPrint: se generan aparte (ver castillo/README.md) y aquí solo se indexan.
+    # Planos para Litematica: se generan aparte (ver castillo/README.md) y aquí solo se indexan.
     sdir = os.path.join(folder, "schematics")
     for name in sorted(os.listdir(sdir)) if os.path.isdir(sdir) else []:
         with open(os.path.join(sdir, name), "rb") as fh:
