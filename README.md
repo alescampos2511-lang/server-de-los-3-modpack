@@ -1,4 +1,4 @@
-# Server de los 3: modpack
+# micrasito: modpack
 
 Minecraft **26.3** con **Fabric (loader 0.20.1)**. Se actualiza solo cada vez que abres el juego.
 

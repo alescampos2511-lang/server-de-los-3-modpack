@@ -1,4 +1,4 @@
-"""Arma el modpack "Server de los 3" (Minecraft 26.3 + Fabric) desde Modrinth, resolviendo dependencias.
+"""Arma el modpack "micrasito" (Minecraft 26.3 + Fabric) desde Modrinth, resolviendo dependencias.
 
 Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 - <salida.mrpack>: archivo para importar a mano en Prism o la app de Modrinth.
@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "Server de los 3", "BurritoMojoJojo", "2.0.3"
+NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.4"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
