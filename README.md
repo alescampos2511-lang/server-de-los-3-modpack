@@ -1,11 +1,11 @@
 # Server de los 3: modpack
 
-Minecraft **26.3** con **NeoForge 26.3.0.119**. Se actualiza solo cada vez que abres el juego.
+Minecraft **26.3** con **Fabric (loader 0.20.1)**. Se actualiza solo cada vez que abres el juego.
 
 ## Instalación (una sola vez)
 
 1. Instala **[Prism Launcher](https://prismlauncher.org/)** e inicia sesión con tu cuenta de Minecraft.
-2. **Agregar instancia** → elige la versión **26.3** → abajo a la derecha, en *Mod loader*, elige **NeoForge** versión **26.3.0.119** → **Aceptar**.
+2. **Agregar instancia** → elige la versión **26.3** → abajo a la derecha, en *Mod loader*, elige **Fabric** versión **0.20.1** → **Aceptar**.
 3. Descarga **[packwiz-installer-bootstrap.jar](https://github.com/packwiz/packwiz-installer-bootstrap/releases/download/v0.0.3/packwiz-installer-bootstrap.jar)**.
 4. Clic derecho en la instancia → **Carpeta** (o "Abrir carpeta .minecraft") y pega ahí el archivo `packwiz-installer-bootstrap.jar`.
    - Debe quedar junto a las carpetas `saves`, `mods`, etc. Si no existe la carpeta `minecraft`, abre el juego una vez y ciérralo.
