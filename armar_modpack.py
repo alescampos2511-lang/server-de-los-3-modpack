@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.4"
+NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.5"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -21,14 +21,16 @@ MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "e
         "modernfix-mvus", "rrls", "alternate-current", "particle-core",
         "minecraftcapes", "wavey-capes",
         "litematica", "litematica-printer",  # en vez de BuildPrint; leen schematics/castillo.schem
-        "freecam", "modmenu"]
+        "freecam", "modmenu", "trade-cycling"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = {"polymer"}  # Polymer es la librería de Universal Graves: en el cliente sobra
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
-RESOURCEPACKS = ["armored-legacy", "visual-armor-trims", "better-lanterns",
+RESOURCEPACKS = ["mandalas-gui-dark-mode", "armored-legacy", "visual-armor-trims", "better-lanterns",
                  "remodeled-doors", "rays-3d-ladders", "rays-3d-rails", "better-leaves", "fancy-crops",
                  "os-colorful-grasses", "fresh-flower-pots", "mt-ct-d", "vanilla-exp"]
+# Sin versión para 26.3: se fija una versión concreta y el pack se marca como aceptado aunque sea "incompatible".
+PINNED = {"mandalas-gui-dark-mode": "Z2ajDlEE"}  # Mandala's GUI - Dark mode 2.1 (1.21.6-1.21.11)
 # Dependencias de otro loader que algunos jars multiloader declaran de más (Zoomify pide Kotlin for Forge).
 IGNORED_DEPS = {"kotlin-lang-forge"}
 UA = {"User-Agent": "mrpack-builder/1.0"}
@@ -48,7 +50,10 @@ def add(pid, via=None, pack=False):
     if proj["id"] in seen or proj["slug"] in IGNORED_DEPS:
         return
     seen.add(proj["id"])
-    vers = get(f"/project/{proj['id']}/version", loaders=["minecraft"] if pack else [LOADER], game_versions=[MC])
+    if proj["slug"] in PINNED:
+        vers = [get(f"/version/{PINNED[proj['slug']]}")]
+    else:
+        vers = get(f"/project/{proj['id']}/version", loaders=["minecraft"] if pack else [LOADER], game_versions=[MC])
     if not vers:
         sys.exit(f"ERROR: {proj['slug']} no tiene versión {LOADER} {MC}")
     v = ([x for x in vers if x["version_type"] == "release"] or vers)[0]
@@ -75,9 +80,10 @@ def options_txt():
     files = {e["slug"]: e["filename"] for e in entries if e["folder"] == "resourcepacks"}
     slugs = [get(f"/project/{p}")["slug"] if p not in files else p for p in RESOURCEPACKS]
     activos = ["vanilla", "mod_resources"] + ["file/" + files[s] for s in reversed(slugs)]
+    incompatibles = ["file/" + files[s] for s in reversed(slugs) if s in PINNED]
     return (f"version:{OPTIONS_VERSION}\n"
             f"resourcePacks:{json.dumps(activos, ensure_ascii=False, separators=(',', ':'))}\n"
-            "incompatibleResourcePacks:[]\n")
+            f"incompatibleResourcePacks:{json.dumps(incompatibles, ensure_ascii=False, separators=(',', ':'))}\n")
 
 
 def write_mrpack(out):

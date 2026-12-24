@@ -276,6 +276,11 @@ hash = "2c215241bffdedfaddc0ec02dd70be02010d5663b1a240e0dfb58fb1a5e1a0a5"
 metafile = true
 
 [[files]]
+file = "mods/trade-cycling.pw.toml"
+hash = "e6a89097f8cf10c5ef593a961a0a5a3b4ac7cb26a7d71ae8d47e58ca31d0409a"
+metafile = true
+
+[[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "0dc82066f0bb4e444b15f274d4a112c3508ae9310fa37f174a33cdb3c223934c"
 metafile = true
@@ -317,7 +322,7 @@ metafile = true
 
 [[files]]
 file = "options.txt"
-hash = "bb56f1453399f9bf959f487e4a71fba3bc4be901a60ac26ca75a6449ae419569"
+hash = "e1082d1e0a1c83d125d308d7f7880a6c8fc9135dd3d95b679f5103954a2eeb6d"
 preserve = true
 
 [[files]]
@@ -343,6 +348,11 @@ metafile = true
 [[files]]
 file = "resourcepacks/fresh-flower-pots.pw.toml"
 hash = "83514e823a0a408a40fc9be1fab4ef960e24014df732cbc28de02be151eb863f"
+metafile = true
+
+[[files]]
+file = "resourcepacks/mandalas-gui-dark-mode.pw.toml"
+hash = "8ed45d3cf487c5ed8736050223b1b4211d79b44587031238afae1844199727cc"
 metafile = true
 
 [[files]]
