@@ -221,8 +221,13 @@ hash = "aa73c5c61a2e26d7c8aeafca23504f4e34e9d34238fffe4613b6f314dfd35776"
 metafile = true
 
 [[files]]
-file = "mods/polymer.pw.toml"
-hash = "3d332588c1ef0c4ae460d815dee42526f1ebe3d4f7a6fa01b5f3012f3442efd7"
+file = "mods/pneumono_core.pw.toml"
+hash = "fcbc7d28c0dcb13027fd358fcc893240bcad677bef271e0a666d44d5ddbad032"
+metafile = true
+
+[[files]]
+file = "mods/pneumono_gravestones.pw.toml"
+hash = "53e28e82bbfaace3c3dcbc566e1b99d726d718f38f8731a9b19c0b3e2dac69f8"
 metafile = true
 
 [[files]]
@@ -283,11 +288,6 @@ metafile = true
 [[files]]
 file = "mods/travelersbackpack.pw.toml"
 hash = "0dc82066f0bb4e444b15f274d4a112c3508ae9310fa37f174a33cdb3c223934c"
-metafile = true
-
-[[files]]
-file = "mods/universal-graves.pw.toml"
-hash = "0b8dfdec9a2625121cdce419d34605e35689ba704cb4d75ada5cbfeeb77c6b4d"
 metafile = true
 
 [[files]]

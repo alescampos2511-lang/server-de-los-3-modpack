@@ -1,12 +1,12 @@
 name = "micrasito"
 author = "BurritoMojoJojo"
-version = "2.0.6"
+version = "2.0.7"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "6ba1edd3bf863555f137ad749120f5e1a69ddc9f12c48b644ac5bc63d0cde183"
+hash = "53392603bf7fa4b915306a85221cf2e384a1c392f303123cb88e6cec53f45c35"
 
 [versions]
 minecraft = "26.3"
