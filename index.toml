@@ -187,7 +187,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonrise-opt.pw.toml"
-hash = "3d91f1fbec6fc208ac904d64c9669dd6fab5b7b69c3f50114d81ab41b44e73d1"
+hash = "5706e2e988dfd1431f43e94f9bb1cd392c07388997412fd14915fd9330a64c26"
 metafile = true
 
 [[files]]

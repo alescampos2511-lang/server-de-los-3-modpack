@@ -1,6 +1,6 @@
 name = "Moonrise"
 filename = "Moonrise-Fabric-1.2.3+67ddf0d.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/KOHu7RCS/versions/uMWzffdw/Moonrise-Fabric-1.2.3%2B67ddf0d.jar"
