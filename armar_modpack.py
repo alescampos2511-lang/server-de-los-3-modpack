@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.5"
+NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.6"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -24,6 +24,9 @@ MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "e
         "freecam", "modmenu", "trade-cycling"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = {"polymer"}  # Polymer es la librería de Universal Graves: en el cliente sobra
+# Solo en el cliente: la paleta rápida de Moonrise se salta el disfraz de bloques de Polymer en el servidor
+# (las tumbas llegan con un ID que el cliente no conoce y lo desconecta con "Network Protocol Error").
+CLIENT_ONLY: set[str] = {"moonrise-opt"}
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
 RESOURCEPACKS = ["mandalas-gui-dark-mode", "armored-legacy", "visual-armor-trims", "better-lanterns",
@@ -64,6 +67,8 @@ def add(pid, via=None, pack=False):
         client, server = proj["client_side"] != "unsupported", proj["server_side"] != "unsupported"
         if proj["slug"] in SERVER_ONLY:
             client, server = False, True
+        if proj["slug"] in CLIENT_ONLY:
+            client, server = True, False
     entries.append({"slug": proj["slug"], "title": proj["title"], "project_id": proj["id"], "version_id": v["id"],
                     "folder": "resourcepacks" if pack else "mods", "filename": f["filename"], "url": f["url"],
                     "hashes": f["hashes"], "size": f["size"], "client": client, "server": server})
