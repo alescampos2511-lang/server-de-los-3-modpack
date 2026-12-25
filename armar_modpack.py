@@ -6,7 +6,7 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.8"
+NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.9"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
@@ -25,8 +25,9 @@ MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "e
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = set()
 # Solo en el cliente aunque Modrinth diga que van en ambos lados.
-# Ojo: Moonrise en el servidor no se lleva con mods de Polymer (su paleta rápida se salta el disfraz de bloques).
-CLIENT_ONLY: set[str] = set()
+# Moonrise en el servidor tumba el server con Naturalist (NPE en naturalist$includeMobParts al revisar
+# spawns de peces; pasó el 20 y el 24 de dic.) y no se lleva con mods de Polymer.
+CLIENT_ONLY: set[str] = {"moonrise-opt"}
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
 RESOURCEPACKS = ["mandalas-gui-dark-mode", "armored-legacy", "visual-armor-trims", "better-lanterns",
