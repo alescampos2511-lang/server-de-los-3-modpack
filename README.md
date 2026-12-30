@@ -1,6 +1,7 @@
-# micrasito: modpack
+# micrasito vanilla: modpack
 
 Minecraft **26.3** con **Fabric (loader 0.20.1)**. Se actualiza solo cada vez que abres el juego.
+Solo mods de optimización y Litematica. El pack anterior, con mods de contenido, está en la rama `micrasito-mods`.
 
 ## Instalación (una sola vez)
 
@@ -23,9 +24,8 @@ Listo. Cada vez que abras el juego se bajan solos los cambios del modpack.
 
 ## Si tu PC es modesta
 
-- Sin shaders; distancia de renderizado 8–10.
+- Distancia de renderizado 8–10.
 - *Opciones → Video*: gráficos **Rápidos**, nubes apagadas, partículas mínimas.
-- En *Opciones → Paquetes de recursos* puedes quitar los más pesados: Armored Legacy y Better Leaves.
 
 ## Para quien mantiene el pack
 

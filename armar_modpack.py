@@ -6,35 +6,21 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "2.0.9"
+NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "3.0.0"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
-MODS = ["fabric-api", "lithium", "ferrite-core", "chunky", "spark", "sodium", "entityculling", "immediatelyfast",
-        "travelersbackpack", "xaeros-minimap", "xaeros-world-map", "jei", "jade",
-        "appleskin", "waystones", "simple-voice-chat",
-        "moonrise-opt", "clumps", "packet-fixer", "dynamic-fps", "moreculling", "badoptimizations",
-        "sodium-extra", "reeses-sodium-options", "iris", "sodium-shadowy-path-blocks", "lambdynamiclights",
-        "entity-model-features", "entitytexturefeatures", "fusion-connected-textures", "inventory-essentials",
-        # Sin versión Fabric 26.3: Sophisticated Storage (se usan cofres normales), Furnitury, GraveStone y AI Improvements.
-        "pneumono_gravestones",  # tumbas con bloque real (en ambos lados); antes Universal Graves, que dependía de Polymer
-        "mouse-tweaks", "controlling", "rightclickharvest", "ambientsounds", "naturalist", "immersive-paintings", "zoomify",
-        "modernfix-mvus", "rrls", "alternate-current", "particle-core",
-        "minecraftcapes", "wavey-capes",
-        "litematica", "litematica-printer",  # en vez de BuildPrint; leen schematics/castillo.schem
-        "freecam", "modmenu", "trade-cycling"]
+# Desde la 3.0.0 el pack es para el server vanilla técnico: solo optimización y Litematica.
+# El pack con mods de contenido (mundo micrasito) quedó en la rama "micrasito-mods".
+MODS = ["fabric-api", "lithium", "ferrite-core", "krypton", "sodium", "entityculling", "immediatelyfast",
+        "moreculling", "dynamic-fps", "badoptimizations", "litematica"]
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = set()
 # Solo en el cliente aunque Modrinth diga que van en ambos lados.
-# Moonrise en el servidor tumba el server con Naturalist (NPE en naturalist$includeMobParts al revisar
-# spawns de peces; pasó el 20 y el 24 de dic.) y no se lleva con mods de Polymer.
-CLIENT_ONLY: set[str] = {"moonrise-opt"}
+CLIENT_ONLY: set[str] = set()
 # Paquetes de recursos (solo cliente), activos de fábrica.
 # En orden de prioridad: el primero queda arriba del todo y el último (la base) abajo.
-RESOURCEPACKS = ["mandalas-gui-dark-mode", "armored-legacy", "visual-armor-trims", "better-lanterns",
-                 "remodeled-doors", "rays-3d-ladders", "rays-3d-rails", "better-leaves", "fancy-crops",
-                 "os-colorful-grasses", "fresh-flower-pots", "mt-ct-d", "vanilla-exp"]
-# Sin versión para 26.3: se fija una versión concreta y el pack se marca como aceptado aunque sea "incompatible".
-PINNED = {"mandalas-gui-dark-mode": "Z2ajDlEE"}  # Mandala's GUI - Dark mode 2.1 (1.21.6-1.21.11)
+RESOURCEPACKS: list[str] = []
+PINNED: dict[str, str] = {}  # slug -> id de versión, para fijar una concreta
 # Dependencias de otro loader que algunos jars multiloader declaran de más (Zoomify pide Kotlin for Forge).
 IGNORED_DEPS = {"kotlin-lang-forge"}
 UA = {"User-Agent": "mrpack-builder/1.0"}
@@ -99,7 +85,7 @@ def write_mrpack(out):
                       "server": "required" if e["server"] else "unsupported"},
               "downloads": [e["url"]], "fileSize": e["size"]} for e in entries]
     index = {"formatVersion": 1, "game": "minecraft", "versionId": VERSION, "name": NAME,
-             "summary": f"Minecraft {MC} Fabric: optimización, mochilas, mapas y calidad de vida",
+             "summary": f"Minecraft {MC} Fabric: vanilla técnico, optimización y Litematica",
              "files": files, "dependencies": {"minecraft": MC, "fabric-loader": FABRIC_LOADER}}
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
         z.writestr("modrinth.index.json", json.dumps(index, indent=2))
