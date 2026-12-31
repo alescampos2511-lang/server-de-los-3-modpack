@@ -6,13 +6,14 @@ Uso: python3 armar_modpack.py <salida.mrpack> [carpeta_packwiz]
 """
 import hashlib, json, os, shutil, sys, urllib.parse, urllib.request, zipfile
 
-NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "3.0.0"
+NAME, AUTHOR, VERSION = "micrasito", "BurritoMojoJojo", "3.0.1"
 MC, LOADER, FABRIC_LOADER = "26.3", "fabric", "0.20.1"
 OPTIONS_VERSION = 5023  # versión de datos de options.txt en 26.3
 # Desde la 3.0.0 el pack es para el server vanilla técnico: solo optimización y Litematica.
 # El pack con mods de contenido (mundo micrasito) quedó en la rama "micrasito-mods".
 MODS = ["fabric-api", "lithium", "ferrite-core", "krypton", "sodium", "entityculling", "immediatelyfast",
-        "moreculling", "dynamic-fps", "badoptimizations", "litematica"]
+        "moreculling", "dynamic-fps", "badoptimizations", "litematica",
+        "simple-voice-chat"]  # el chat de voz también va en el server
 # Solo en el servidor aunque Modrinth diga que van en ambos lados (los clientes que lo quieran lo ponen a mano).
 SERVER_ONLY: set[str] = set()
 # Solo en el cliente aunque Modrinth diga que van en ambos lados.

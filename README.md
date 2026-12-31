@@ -1,7 +1,7 @@
 # micrasito vanilla: modpack
 
 Minecraft **26.3** con **Fabric (loader 0.20.1)**. Se actualiza solo cada vez que abres el juego.
-Solo mods de optimización y Litematica. El pack anterior, con mods de contenido, está en la rama `micrasito-mods`.
+Solo mods de optimización, Litematica y chat de voz. El pack anterior, con mods de contenido, está en la rama `micrasito-mods`.
 
 ## Instalación (una sola vez)
 
